@@ -6214,6 +6214,17 @@
   "products": "유압브레이커,트럭크레인,플라즈마 파암장비,특장차,산업기계,건설기계 제조,도매",
   "region": "경기도"
  },
+ "0175C0": {
+  "ceo": "김재형",
+  "fiscal_month": "12월",
+  "homepage": "http://www.eu-cast.com",
+  "industry": "통신 및 방송 장비 제조업",
+  "listed": "2026-11-30",
+  "market": "K",
+  "name": "유캐스트",
+  "products": "LTE 및 5G 통신장비",
+  "region": "경기도"
+ },
  "017650": {
   "ceo": "류  창  승",
   "fiscal_month": "12월",
@@ -20334,7 +20345,7 @@
   "industry": "소프트웨어 개발 및 공급업",
   "listed": "2014-11-12",
   "market": "K",
-  "name": "넥써쓰",
+  "name": "원",
   "products": "소프트웨어 개발 및 공급",
   "region": "경기도"
  },

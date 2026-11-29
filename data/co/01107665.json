@@ -34,7 +34,7 @@
    }
   ]
  },
- "checked": "2026-11-23T02:16+09:00",
+ "checked": "2026-11-30T07:00+09:00",
  "corp_code": "01107665",
  "fs_annual": {
   "amort": 11109793,
@@ -69,56 +69,56 @@
   "revenue": 353228450
  },
  "fs_interim": {
-  "amort": 1939322,
-  "assets": 2557837566,
-  "capex": 2770807,
+  "amort": 2908983,
+  "assets": 3155861971,
+  "capex": 43135398,
   "capital": 477306364,
-  "cash": 1474394174,
-  "cur_assets": 1811518709,
-  "cur_liab": 82869992,
-  "debt": 7126012,
+  "cash": 1453189023,
+  "cur_assets": 2386325522,
+  "cur_liab": 665865108,
+  "debt": 6967973,
   "debt_hist": [
    null,
    4436641,
-   7126012
+   6967973
   ],
   "debt_items": [
    "단기차입금",
    "비유동리스부채",
    "유동리스부채"
   ],
-  "dep": 37582044,
-  "equity": 2461182097,
-  "fin_cost": 336731,
+  "dep": 53381177,
+  "equity": 2476782925,
+  "fin_cost": 186748,
   "fs": "CFS",
-  "interest_paid": 79813,
-  "liab": 96655469,
-  "ni": 10113948,
-  "ocf": 67369083,
-  "op": 14517320,
-  "period": "2026 반기",
-  "revenue": 145287889
+  "interest_paid": 186748,
+  "liab": 679079046,
+  "ni": 25714777,
+  "ocf": 86173713,
+  "op": 31288337,
+  "period": "2026 3Q",
+  "revenue": 245971148
  },
  "holders": {
-  "as_of": "2026-06-30",
+  "as_of": "2026-09-30",
   "top": [
    {
     "name": "다이중치우",
     "pct": 16.98,
     "relation": "본인",
-    "shares": 24322773
+    "shares": 6080693
    },
    {
     "name": "GAO YU",
     "pct": 3.08,
     "relation": "계열사임원",
-    "shares": 4417000
+    "shares": 1104250
    }
   ],
   "total_pct": 20.06
  },
- "latest_name": "[기재정정]반기보고서 (2026.06)",
- "latest_rcept": "20260929000627",
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261127001893",
  "pv": 4,
  "treasury_shares": 8765
 }
