@@ -331,8 +331,14 @@ def build_profile(dart, corp_code, old, today):
         for cand in same:
             try:
                 docs = dart.document(cand["rcept_no"])
-                body = max(docs.values(), key=len) if docs else ""
-                biz = docparse.annual_business(body)
+                # 대기업은 첨부 감사보고서가 본문보다 길 수 있다 → 길이순으로 보되 '사업의 내용'이 나오는 파일을 쓴다
+                body, biz = "", None
+                for b_ in sorted(docs.values(), key=len, reverse=True) if docs else []:
+                    biz = docparse.annual_business(b_)
+                    body = body or b_
+                    if biz:
+                        body = b_
+                        break
             except (DartError, ValueError) as e:
                 log.warning("사업보고서 원문 실패 %s: %s", corp_code, e)
                 continue
@@ -345,6 +351,7 @@ def build_profile(dart, corp_code, old, today):
         else:
             prof["business"] = prof.get("business") or {}
             prof["biz_retry"] = True     # 원본까지 봐도 없으면 다시 시도하지 않는다
+        prof["bv"] = BIZ_VERSION
         rows, fs = dart.full_statements(corp_code, ay, "11011")
         prof["fs_annual"] = {"period": f"{ay} 연간", "fs": fs, **fs_detail(rows)} if rows else {}
         fill_dep_from_notes(prof["fs_annual"], main)
@@ -447,7 +454,14 @@ def match_crno(dart, records, info, today, cap=500):
     return n
 
 
-def pick_targets(records, info, watch, today):
+BIZ_VERSION = 2  # 사업의 내용 파일 고르는 방식 (2: 첨부 감사보고서보다 짧은 본문도 찾음)
+
+
+def listed_codes(listed, corpcodes):
+    return [corpcodes[s_] for s_ in listed if s_ in corpcodes]
+
+
+def pick_targets(records, info, watch, today, listed=()):
     """[(우선순위키, corp_code)] — 최근 조달이 있는 회사부터"""
     cutoff = (today - timedelta(days=config.PROFILE_TARGET_DAYS)).isoformat()
     jur = {v.get("jurir_no"): k for k, v in info.items() if v.get("jurir_no")}
@@ -457,6 +471,8 @@ def pick_targets(records, info, watch, today):
         d = r.get("board_dt") or r.get("sub_dt") or r.get("issue_dt") or r.get("rcept_dt") or ""
         if cc and d >= cutoff and d > last.get(cc, ""):
             last[cc] = d
+    for cc in listed:       # 조달 이력이 없는 상장사도 맨 뒤에 (조달 제안 보고서의 '회사 한눈에'용)
+        last.setdefault(cc, "0000")
     for cc in watch:
         last[cc] = "9999"   # 관심 회사는 맨 앞
     return [cc for cc, _ in sorted(last.items(), key=lambda x: x[1], reverse=True)]
@@ -560,13 +576,13 @@ def run(dart, store, today=None):
         t0 = time.time()
         watch = resolve_watchlist(read_watchlist(), listed, corpcodes)
         diag["crno_matched"] = match_crno(dart, store.records, info, today)
-        targets = pick_targets(store.records, info, watch, today)
+        targets = pick_targets(store.records, info, watch, today, listed_codes(listed, corpcodes))
         diag["targets"] = len(targets)
         todo = []
         for corp in targets:
             old = load_json(f"co/{corp}.json", None)
             if old and old.get("pv") == PROFILE_VERSION and not _stale(old.get("checked"), config.PROFILE_RECHECK_DAYS) \
-                    and (old.get("business") or not old.get("annual_name") or old.get("biz_retry")):
+                    and (old.get("business") or not old.get("annual_name") or (old.get("biz_retry") and old.get("bv") == BIZ_VERSION)):
                 continue
             todo.append((corp, old))
         diag["profiles_fresh"] = len(targets) - len(todo)
