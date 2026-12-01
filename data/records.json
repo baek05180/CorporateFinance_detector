@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-01T09:13+09:00",
+  "data_updated": "2026-12-01T19:22+09:00",
   "last_daily": "2026-12-01T09:13+09:00"
  },
  "records": {
@@ -146208,6 +146208,42 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251211000323",
    "ytm": 0.0
   },
+  "CB:01588189:1": {
+   "amended": false,
+   "amount": 10000000000,
+   "board_dt": "2026-12-01",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01588189",
+   "corp_name": "씨메스로보틱스",
+   "coupon": 0.0,
+   "dilution": 3.27,
+   "exercise_from": "2027-12-22",
+   "exercise_to": "2031-11-22",
+   "first_seen": "2026-12-01T19:22+09:00",
+   "id": "CB:01588189:1",
+   "lead": null,
+   "maturity": "2031-12-22",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-22",
+   "price": 25000,
+   "purposes": {
+    "운영": 10000000000
+   },
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000430",
+   "refix_floor": 21250,
+   "series": "1",
+   "shares": 400000,
+   "source": "DART",
+   "stock_code": "475400",
+   "type": "CB",
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000430",
+   "ytm": 3.0
+  },
   "CB:01593668:-": {
    "amended": true,
    "amount": null,
@@ -147512,6 +147548,42 @@
    "updated": "2026-10-26T09:30+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241224000394",
    "ytm": null
+  },
+  "CB:01810477:1": {
+   "amended": false,
+   "amount": 33400000000,
+   "board_dt": "2026-12-01",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01810477",
+   "corp_name": "노타",
+   "coupon": 0.0,
+   "dilution": 10.24,
+   "exercise_from": "2027-12-15",
+   "exercise_to": "2031-11-14",
+   "first_seen": "2026-12-01T19:22+09:00",
+   "id": "CB:01810477:1",
+   "lead": null,
+   "maturity": "2031-12-14",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-14",
+   "price": 13654,
+   "purposes": {
+    "운영": 33400000000
+   },
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000311",
+   "refix_floor": 10924,
+   "series": "1",
+   "shares": 2446169,
+   "source": "DART",
+   "stock_code": "486990",
+   "type": "CB",
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000311",
+   "ytm": 0.0
   },
   "EB:00101433:40": {
    "amended": false,
@@ -353251,9 +353323,9 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000187"
   },
   "RIGHTS:01085442:20261126000956": {
-   "amended": false,
+   "amended": true,
    "amount": 1700000250,
-   "board_dt": "2026-11-26",
+   "board_dt": "2026-12-01",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "N",
@@ -353266,18 +353338,19 @@
    "new_common": 2615385,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261126000956",
    "par_value": 500,
    "purposes": {
     "채무상환": 1700000250
    },
-   "rcept_dt": "2026-11-26",
-   "rcept_no": "20261126000956",
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000302",
    "source": "DART",
    "stock_code": "212310",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-27T05:12+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000956"
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000302"
   },
   "RIGHTS:01089378:20250108000489": {
    "amended": true,
@@ -368890,7 +368963,7 @@
   "RIGHTS:01492217:20261124000227": {
    "amended": true,
    "amount": 3999997946,
-   "board_dt": "2026-11-24",
+   "board_dt": "2026-12-01",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
@@ -368903,18 +368976,19 @@
    "new_common": 5018818,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261124000227",
    "par_value": 500,
    "purposes": {
     "운영": 3999997946
    },
-   "rcept_dt": "2026-11-24",
-   "rcept_no": "20261124000227",
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000359",
    "source": "DART",
    "stock_code": "373110",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-24T15:27+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000227"
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000359"
   },
   "RIGHTS:01492651:20260417000574": {
    "amended": false,
@@ -368948,31 +369022,33 @@
   },
   "RIGHTS:01492688:20261126000784": {
    "amended": true,
-   "amount": null,
-   "board_dt": "2026-11-27",
+   "amount": 2999998080,
+   "board_dt": "2026-12-01",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "01492688",
    "corp_name": "드림인사이트",
-   "dilution": null,
+   "dilution": 14.27,
    "first_seen": "2026-11-27T05:12+09:00",
    "id": "RIGHTS:01492688:20261126000784",
    "method": "제3자배정증자",
-   "new_common": null,
+   "new_common": 2398080,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20261126000784",
    "par_value": 100,
-   "purposes": {},
-   "rcept_dt": "2026-11-27",
-   "rcept_no": "20261127002030",
+   "purposes": {
+    "운영": 2999998080
+   },
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000387",
    "source": "DART",
    "stock_code": "362990",
-   "stock_kind": null,
+   "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-30T12:07+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002030"
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000387"
   },
   "RIGHTS:01492688:20261127002030": {
    "amended": true,
@@ -371978,6 +372054,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-25T18:20+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002299"
+  },
+  "RIGHTS:01588189:20261201000424": {
+   "amended": false,
+   "amount": 9999971166,
+   "board_dt": "2026-12-01",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01588189",
+   "corp_name": "씨메스로보틱스",
+   "dilution": 3.83,
+   "first_seen": "2026-12-01T19:22+09:00",
+   "id": "RIGHTS:01588189:20261201000424",
+   "method": "제3자배정증자",
+   "new_common": null,
+   "new_other": 453534,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 9999971166
+   },
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000424",
+   "source": "DART",
+   "stock_code": "475400",
+   "stock_kind": "종류주",
+   "type": "RIGHTS",
+   "updated": "2026-12-01T19:22+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000424"
   },
   "RIGHTS:01588426:20260415000129": {
    "amended": false,
