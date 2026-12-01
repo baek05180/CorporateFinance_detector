@@ -1,0 +1,77 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260318000091",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-01T15:36+09:00",
+ "corp_code": "01854392",
+ "fs_annual": {
+  "assets": 11106941037,
+  "capital": 472000000,
+  "cash": 229913,
+  "cur_assets": 11106941037,
+  "cur_liab": 2530000,
+  "debt": 1493604979,
+  "debt_hist": [
+   null,
+   1420546283,
+   1493604979
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 9524945219,
+  "fin_cost": 73058696,
+  "fs": "OFS",
+  "interest": 73058696,
+  "liab": 1581995818,
+  "ni": 177554709,
+  "ocf": 193677877,
+  "period": "2025 연간",
+  "revenue": 0,
+  "st_deposits": 9242517291
+ },
+ "fs_interim": {
+  "assets": 11273342238,
+  "capital": 472000000,
+  "cash": 21442606,
+  "cur_assets": 11273342238,
+  "cur_liab": 2200000,
+  "debt": 1780000000,
+  "debt_hist": [
+   null,
+   1780000000,
+   1780000000
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 9610563061,
+  "fin_cost": 56964738,
+  "fs": "OFS",
+  "interest": 56964738,
+  "liab": 1662779177,
+  "ni": 85617842,
+  "ocf": -17665314,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 9242517291
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "-",
+    "pct": 0.0,
+    "relation": "-",
+    "shares": null
+   }
+  ],
+  "total_pct": 0.0
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000911",
+ "pv": 4,
+ "treasury_shares": null
+}

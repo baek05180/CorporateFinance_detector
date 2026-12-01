@@ -1,0 +1,51 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01963520",
+ "fs_interim": {
+  "assets": 12457698368,
+  "capital": 534000000,
+  "cash": 272291785,
+  "cur_assets": 12457698368,
+  "cur_liab": 8923000,
+  "debt": 1868921142,
+  "debt_hist": [
+   null,
+   1820204486,
+   1868921142
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 10484031174,
+  "fin_cost": 48716656,
+  "fs": "OFS",
+  "liab": 1973667194,
+  "ni": 77839522,
+  "ocf": -4370219,
+  "op": -37397850,
+  "period": "2026 3Q",
+  "st_deposits": 12010661929
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "에스브이인베스트먼트㈜",
+    "pct": 5.62,
+    "relation": "본인",
+    "shares": 300000
+   },
+   {
+    "name": "에스브이파트너스㈜",
+    "pct": 0.19,
+    "relation": "관계회사",
+    "shares": 10000
+   }
+  ],
+  "total_pct": 5.81
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000038",
+ "pv": 4,
+ "treasury_shares": null
+}

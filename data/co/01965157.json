@@ -1,0 +1,43 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01965157",
+ "fs_interim": {
+  "assets": 2961263734,
+  "capital": 41000000,
+  "cash": 2960975094,
+  "cur_assets": 2961263734,
+  "debt": 2260794642,
+  "debt_hist": [
+   null,
+   2205151221,
+   2260794642
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 635648404,
+  "fin_cost": 55643421,
+  "fs": "OFS",
+  "liab": 2325615330,
+  "ni": -59797826,
+  "ocf": -21469059,
+  "op": -22504890,
+  "period": "2026 3Q"
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "에이아이피벤처파트너스(주)",
+    "pct": 73.17,
+    "relation": "본인",
+    "shares": 300000
+   }
+  ],
+  "total_pct": 73.17
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000261",
+ "pv": 4,
+ "treasury_shares": null
+}

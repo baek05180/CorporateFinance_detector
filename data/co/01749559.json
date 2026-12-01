@@ -1,0 +1,69 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01749559",
+ "fs_interim": {
+  "assets": 62536141949,
+  "capex": 1811733130,
+  "capital": 2308265000,
+  "cash": 8313038862,
+  "cur_assets": 51609099620,
+  "cur_liab": 2707822964,
+  "equity": 59817016690,
+  "fin_cost": 4470507309,
+  "fs": "OFS",
+  "interest_paid": 2727739,
+  "liab": 2719125259,
+  "ni": 3466492512,
+  "ocf": 5928451995,
+  "op": 7248352871,
+  "period": "2026 3Q",
+  "revenue": 21820864845,
+  "st_deposits": 21000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "김성포",
+    "pct": 30.1,
+    "relation": "본인",
+    "shares": 6946860
+   },
+   {
+    "name": "권미영",
+    "pct": 3.35,
+    "relation": "임원",
+    "shares": 772975
+   },
+   {
+    "name": "김준호",
+    "pct": 2.88,
+    "relation": "임원",
+    "shares": 663660
+   },
+   {
+    "name": "이선기",
+    "pct": 2.77,
+    "relation": "임원",
+    "shares": 638660
+   },
+   {
+    "name": "김경포",
+    "pct": 2.74,
+    "relation": "형제",
+    "shares": 632295
+   },
+   {
+    "name": "정삼현",
+    "pct": 2.22,
+    "relation": "임원",
+    "shares": 512610
+   }
+  ],
+  "total_pct": 44.06
+ },
+ "latest_name": "[기재정정]분기보고서 (2026.09)",
+ "latest_rcept": "20261117000004",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,60 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01722066",
+ "fs_interim": {
+  "assets": 45820801325,
+  "capex": 472703171,
+  "capital": 1027041100,
+  "cash": 4685552154,
+  "cur_assets": 42910385069,
+  "cur_liab": 9201480976,
+  "debt": 207849443,
+  "debt_hist": [
+   null,
+   228208772,
+   207849443
+  ],
+  "debt_items": [
+   "리스부채"
+  ],
+  "equity": 36481296505,
+  "fin_cost": 53132425,
+  "fs": "CFS",
+  "interest_paid": 15152736,
+  "liab": 9339504820,
+  "ni": -1828504733,
+  "ocf": 1157578288,
+  "op": -1899216296,
+  "period": "2026 3Q",
+  "revenue": 13603222772,
+  "st_deposits": 25000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "김민교",
+    "pct": 46.66,
+    "relation": "최대주주",
+    "shares": 4792405
+   },
+   {
+    "name": "장원선",
+    "pct": 9.15,
+    "relation": "임원",
+    "shares": 939360
+   },
+   {
+    "name": "송준봉",
+    "pct": 0.96,
+    "relation": "임원",
+    "shares": 98612
+   }
+  ],
+  "total_pct": 56.77
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000905",
+ "pv": 4,
+ "treasury_shares": null
+}

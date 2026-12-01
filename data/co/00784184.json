@@ -1,0 +1,79 @@
+{
+ "checked": "2026-12-01T15:28+09:00",
+ "corp_code": "00784184",
+ "fs_interim": {
+  "assets": 136129403831,
+  "capex": 9446129950,
+  "capital": 3878140000,
+  "cash": 18959519735,
+  "cur_assets": 58520482786,
+  "cur_liab": 45192537983,
+  "debt": 482197671,
+  "debt_hist": [
+   null,
+   561935537,
+   482197671
+  ],
+  "debt_items": [
+   "비유동리스부채",
+   "유동성금융리스부채"
+  ],
+  "equity": 70301843108,
+  "fin_cost": 4994845327,
+  "fs": "OFS",
+  "interest_paid": 1210890380,
+  "liab": 65827560723,
+  "ni": 15609335839,
+  "ocf": 20251398159,
+  "op": 22743392219,
+  "period": "2026 3Q",
+  "revenue": 100235812682,
+  "st_deposits": 933904000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "조덕형",
+    "pct": 44.54,
+    "relation": "본인",
+    "shares": 3208080
+   },
+   {
+    "name": "김남수",
+    "pct": 14.56,
+    "relation": "등기임원",
+    "shares": 1049100
+   },
+   {
+    "name": "송원호",
+    "pct": 8.51,
+    "relation": "비등기임원",
+    "shares": 612900
+   },
+   {
+    "name": "조준",
+    "pct": 6.19,
+    "relation": "등기임원,\n직계비속",
+    "shares": 445920
+   },
+   {
+    "name": "최진수",
+    "pct": 0.07,
+    "relation": "비등기임원",
+    "shares": 5029
+   },
+   {
+    "name": "장혜원",
+    "pct": 0.07,
+    "relation": "비등기임원",
+    "shares": 4737
+   }
+  ],
+  "total_pct": 74.14
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000131",
+ "pv": 4,
+ "treasury_shares": null
+}

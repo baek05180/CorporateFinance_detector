@@ -1,0 +1,51 @@
+{
+ "checked": "2026-12-01T15:28+09:00",
+ "corp_code": "02036869",
+ "fs_interim": {
+  "assets": 1983843380,
+  "capital": 24000000,
+  "cash": 1983843380,
+  "cur_assets": 1983843380,
+  "cur_liab": 4990290,
+  "debt": 1274030094,
+  "debt_hist": [
+   null,
+   null,
+   1274030094
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 704822996,
+  "fin_cost": 20739484,
+  "fs": "OFS",
+  "liab": 1279020384,
+  "ni": -35189654,
+  "ocf": -9459880,
+  "op": -14450170,
+  "period": "2026 3Q",
+  "revenue": 0
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "㈜인벡스파트너스",
+    "pct": 41.67,
+    "relation": "본인",
+    "shares": 100000
+   },
+   {
+    "name": "㈜에스제이투자파트너스",
+    "pct": 41.67,
+    "relation": "본인",
+    "shares": 100000
+   }
+  ],
+  "total_pct": 83.33
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001065",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "02031369",
+ "fs_interim": {
+  "assets": 58481509,
+  "capex": 707641,
+  "capital": 3986,
+  "cash": 12709682,
+  "cur_assets": 38169564,
+  "cur_liab": 5959387,
+  "debt": 819993,
+  "debt_hist": [
+   null,
+   1262525,
+   819993
+  ],
+  "debt_items": [
+   "비유동리스부채",
+   "유동리스부채"
+  ],
+  "equity": 52311197,
+  "fin_cost": -118009,
+  "fs": "CFS",
+  "interest_paid": 64081,
+  "liab": 6170312,
+  "ni": -3635792,
+  "ocf": -6597353,
+  "op": -6150326,
+  "period": "2026 3Q",
+  "revenue": 10000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "한상열",
+    "pct": 12.9,
+    "relation": "본인",
+    "shares": 6377495
+   },
+   {
+    "name": "HESED Trust",
+    "pct": 4.3,
+    "relation": "최대주주 가족신탁",
+    "shares": 2125800
+   },
+   {
+    "name": "박성철",
+    "pct": 1.79,
+    "relation": "등기임원",
+    "shares": 884499
+   },
+   {
+    "name": "유진삼",
+    "pct": 1.29,
+    "relation": "등기임원",
+    "shares": 638984
+   },
+   {
+    "name": "김태윤",
+    "pct": 0.17,
+    "relation": "최대주주 친인척",
+    "shares": 83500
+   },
+   {
+    "name": "Stephen Berasi",
+    "pct": 0.1,
+    "relation": "미등기임원",
+    "shares": 48066
+   }
+  ],
+  "total_pct": 20.54
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000370",
+ "pv": 4,
+ "treasury_shares": null
+}

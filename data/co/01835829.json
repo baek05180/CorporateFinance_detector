@@ -1,0 +1,80 @@
+{
+ "checked": "2026-12-01T15:28+09:00",
+ "corp_code": "01835829",
+ "fs_interim": {
+  "assets": 92244315382,
+  "capex": 1079069899,
+  "capital": 5057208500,
+  "cash": 2342149678,
+  "cur_assets": 66452100515,
+  "cur_liab": 53029906695,
+  "debt": 15556280308,
+  "debt_hist": [
+   null,
+   16117843330,
+   15556280308
+  ],
+  "debt_items": [
+   "단기차입금",
+   "리스부채",
+   "유동리스부채"
+  ],
+  "equity": 37737675837,
+  "fin_cost": 458707716,
+  "fs": "CFS",
+  "interest_paid": 455720264,
+  "liab": 54506639545,
+  "ni": 4009905692,
+  "ocf": -916604555,
+  "op": 4447545843,
+  "period": "2026 3Q",
+  "revenue": 118508074212,
+  "st_deposits": 11350000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "김슬기",
+    "pct": 41.76,
+    "relation": "최대주주 본인",
+    "shares": 4223660
+   },
+   {
+    "name": "신경도",
+    "pct": 4.84,
+    "relation": "임원",
+    "shares": 490000
+   },
+   {
+    "name": "시도지개인투자조합",
+    "pct": 0.26,
+    "relation": "특수관계인",
+    "shares": 26040
+   },
+   {
+    "name": "한철호",
+    "pct": 0.2,
+    "relation": "임원",
+    "shares": 20650
+   },
+   {
+    "name": "김용근",
+    "pct": 0.02,
+    "relation": "관계회사임원",
+    "shares": 2205
+   },
+   {
+    "name": "박영규",
+    "pct": 0.0,
+    "relation": "관계회사임원",
+    "shares": 0
+   }
+  ],
+  "total_pct": 47.08
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261111000036",
+ "pv": 4,
+ "treasury_shares": null
+}

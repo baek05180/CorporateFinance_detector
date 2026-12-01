@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01379129",
+ "fs_interim": {
+  "assets": 138146096601,
+  "capex": 636127885,
+  "capital": 1882040000,
+  "cash": 39717090451,
+  "cur_assets": 123455916420,
+  "cur_liab": 77168792281,
+  "debt": 10150000000,
+  "debt_hist": [
+   null,
+   6400000000,
+   10150000000
+  ],
+  "debt_items": [
+   "단기차입금"
+  ],
+  "equity": 55067424248,
+  "fin_cost": 936240917,
+  "fs": "CFS",
+  "interest_paid": 416352889,
+  "liab": 83078672353,
+  "ni": 6831599751,
+  "ocf": 264490709,
+  "op": 6489531876,
+  "period": "2026 3Q",
+  "revenue": 50327788005,
+  "st_deposits": 680000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "이주민",
+    "pct": 24.44,
+    "relation": "최대주주 본인",
+    "shares": 4600300
+   },
+   {
+    "name": "이동호",
+    "pct": 14.04,
+    "relation": "임원",
+    "shares": 2641700
+   },
+   {
+    "name": "기유진",
+    "pct": 1.36,
+    "relation": "임원",
+    "shares": 256400
+   },
+   {
+    "name": "송호중",
+    "pct": 0.91,
+    "relation": "임원",
+    "shares": 171100
+   }
+  ],
+  "total_pct": 40.75
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261112000169",
+ "pv": 4,
+ "treasury_shares": null
+}

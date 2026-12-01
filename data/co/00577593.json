@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "00577593",
+ "fs_interim": {
+  "assets": 44887423873,
+  "capex": 351934225,
+  "capital": 6071765000,
+  "cash": 22023728986,
+  "cur_assets": 32475190112,
+  "cur_liab": 8789795307,
+  "debt": 46616814,
+  "debt_hist": [
+   null,
+   247431614,
+   46616814
+  ],
+  "debt_items": [
+   "유동성리스부채"
+  ],
+  "equity": 31936667724,
+  "fin_cost": 371697909,
+  "fs": "CFS",
+  "interest_paid": 70024185,
+  "liab": 12950756149,
+  "ni": 1302611162,
+  "ocf": 2335842830,
+  "op": 1425802659,
+  "period": "2026 3Q",
+  "revenue": 15953439025
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "김용일 ",
+    "pct": 43.53,
+    "relation": "최대주주 ",
+    "shares": 5286604
+   },
+   {
+    "name": "강석주 ",
+    "pct": 3.35,
+    "relation": "관계회사 임원 ",
+    "shares": 406680
+   },
+   {
+    "name": "정진화 ",
+    "pct": 3.28,
+    "relation": "배우자 ",
+    "shares": 398070
+   },
+   {
+    "name": "최동수 ",
+    "pct": 0.8,
+    "relation": "임원 ",
+    "shares": 97574
+   },
+   {
+    "name": "조명희 ",
+    "pct": 0.73,
+    "relation": "관계회사 임원 ",
+    "shares": 89070
+   },
+   {
+    "name": "박도환 ",
+    "pct": 0.62,
+    "relation": "관계회사 임원 ",
+    "shares": 75180
+   }
+  ],
+  "total_pct": 53.42
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261112000430",
+ "pv": 4,
+ "treasury_shares": null
+}

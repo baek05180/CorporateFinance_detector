@@ -4,7 +4,8 @@
  "biz_raw": {},
  "biz_retry": true,
  "business": {},
- "checked": "2026-11-30T06:59+09:00",
+ "bv": 2,
+ "checked": "2026-12-01T15:28+09:00",
  "corp_code": "00174527",
  "fs_annual": {
   "amort": 393726000.0,

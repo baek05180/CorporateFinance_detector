@@ -1,0 +1,44 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "02032951",
+ "fs_interim": {
+  "assets": 1976792136,
+  "capital": 17000000,
+  "cash": 1976773376,
+  "cur_assets": 1976792136,
+  "cur_liab": 264000,
+  "debt": 1552641614,
+  "debt_hist": [
+   null,
+   null,
+   1552641614
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 393690469,
+  "fin_cost": 24932837,
+  "fs": "OFS",
+  "liab": 1583101667,
+  "ni": -37793519,
+  "ocf": -15329884,
+  "op": -15697000,
+  "period": "2026 3Q"
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "인화인베스트먼트(주)",
+    "pct": 88.24,
+    "relation": "본인",
+    "shares": 150000
+   }
+  ],
+  "total_pct": 88.24
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000472",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-01T15:28+09:00",
+ "corp_code": "01956751",
+ "fs_interim": {
+  "assets": 20020964160,
+  "capex": 2659623611,
+  "capital": 6155754000,
+  "cash": 5366224517,
+  "cur_assets": 13258944882,
+  "cur_liab": 3524292006,
+  "debt": 473241514,
+  "debt_hist": [
+   null,
+   272954426,
+   473241514
+  ],
+  "debt_items": [
+   "리스부채"
+  ],
+  "equity": 15445247659,
+  "fin_cost": 3492337377,
+  "fs": "CFS",
+  "interest_paid": 60424091,
+  "liab": 4575716501,
+  "ni": -2398539684,
+  "ocf": -1339093016,
+  "op": 901373362,
+  "period": "2026 3Q",
+  "revenue": 6990595452,
+  "st_deposits": 6000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "신정규",
+    "pct": 41.28,
+    "relation": "본인",
+    "shares": 5082000
+   },
+   {
+    "name": "김준기",
+    "pct": 8.85,
+    "relation": "사내이사",
+    "shares": 1089000
+   },
+   {
+    "name": "박종현",
+    "pct": 8.85,
+    "relation": "사내이사",
+    "shares": 1089000
+   },
+   {
+    "name": "김정묵",
+    "pct": 1.57,
+    "relation": "사내이사",
+    "shares": 193600
+   }
+  ],
+  "total_pct": 60.54
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261119000039",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,112 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260327000068",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-01T15:35+09:00",
+ "corp_code": "01590528",
+ "fs_annual": {
+  "assets": 52211904704,
+  "capex": 1442602902,
+  "capital": 3750709200,
+  "cash": 6905044294,
+  "cur_assets": 46178231446,
+  "cur_liab": 5264426009,
+  "debt": 1634157319,
+  "debt_hist": [
+   1586140116,
+   1705229606,
+   1634157319
+  ],
+  "debt_items": [
+   "단기차입금",
+   "리스부채"
+  ],
+  "equity": 46763235492,
+  "fin_cost": 764937810,
+  "fs": "CFS",
+  "interest_paid": 68920281,
+  "liab": 5448669212,
+  "ni": 9210209041,
+  "ocf": 4985606331,
+  "op": 10392032060,
+  "period": "2025 연간",
+  "revenue": 37943714291,
+  "st_deposits": 10000000000
+ },
+ "fs_interim": {
+  "assets": 51117489347,
+  "capex": 1443994444,
+  "capital": 3762759200,
+  "cash": 7017179367,
+  "cur_assets": 40628521415,
+  "cur_liab": 6454072035,
+  "debt": 1649884286,
+  "debt_hist": [
+   null,
+   1634157319,
+   1649884286
+  ],
+  "debt_items": [
+   "단기차입금",
+   "리스부채"
+  ],
+  "equity": 44272095735,
+  "fin_cost": 1350573788,
+  "fs": "CFS",
+  "interest_paid": 56166251,
+  "liab": 6845393612,
+  "ni": -573519335,
+  "ocf": -419078309,
+  "op": -1263652094,
+  "period": "2026 3Q",
+  "revenue": 27717251822
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "서은택",
+    "pct": 34.42,
+    "relation": "최대주주 본인",
+    "shares": 12950000
+   },
+   {
+    "name": "김종석",
+    "pct": 6.42,
+    "relation": "등기임원",
+    "shares": 2416235
+   },
+   {
+    "name": "이인호",
+    "pct": 3.87,
+    "relation": "등기임원",
+    "shares": 1454950
+   },
+   {
+    "name": "안종구",
+    "pct": 0.86,
+    "relation": "등기임원",
+    "shares": 324000
+   },
+   {
+    "name": "정오진",
+    "pct": 0.41,
+    "relation": "미등기임원",
+    "shares": 155000
+   },
+   {
+    "name": "김승현",
+    "pct": 0.21,
+    "relation": "미등기임원",
+    "shares": 80000
+   }
+  ],
+  "total_pct": 46.41
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001048",
+ "pv": 4,
+ "treasury_shares": null
+}

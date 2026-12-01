@@ -1,0 +1,47 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01867688",
+ "fs_interim": {
+  "assets": 67893305033,
+  "capex": 213647356,
+  "capital": 1099291500,
+  "cash": 14551925477,
+  "cur_assets": 62352797746,
+  "cur_liab": 5276365013,
+  "debt": 18031374,
+  "debt_hist": [
+   null,
+   18031374,
+   18031374
+  ],
+  "debt_items": [
+   "리스부채"
+  ],
+  "equity": 62375253943,
+  "fin_cost": 693473622,
+  "fs": "CFS",
+  "interest_paid": 1929092,
+  "liab": 5518051090,
+  "ni": 4873873068,
+  "ocf": 5510790944,
+  "op": 4979165252,
+  "period": "2026 3Q",
+  "revenue": 51345462428
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "-",
+    "pct": 0.0,
+    "relation": "-",
+    "shares": null
+   }
+  ],
+  "total_pct": 0.0
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116001395",
+ "pv": 4,
+ "treasury_shares": null
+}

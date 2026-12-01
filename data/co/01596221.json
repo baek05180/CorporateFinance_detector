@@ -1,0 +1,38 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01596221",
+ "fs_interim": {
+  "assets": 86073998233,
+  "capex": 760571613,
+  "capital": 3015104100,
+  "cash": 7939710834,
+  "cur_assets": 76265178516,
+  "cur_liab": 9140431407,
+  "equity": 73052717952,
+  "fin_cost": 70291716,
+  "fs": "CFS",
+  "interest_paid": 5671064,
+  "liab": 13021280281,
+  "ni": -9957617523,
+  "ocf": 7769935914,
+  "op": 7462204359,
+  "period": "2026 3Q",
+  "revenue": 25330101353
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "민남홍",
+    "pct": 52.91,
+    "relation": "최대주주본인",
+    "shares": 15953855
+   }
+  ],
+  "total_pct": 52.91
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261111000031",
+ "pv": 4,
+ "treasury_shares": 1495
+}

@@ -1,0 +1,46 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "02029258",
+ "fs_interim": {
+  "assets": 16913805286,
+  "capital": 870000000,
+  "cash": 2896797734,
+  "cur_assets": 16913805286,
+  "cur_liab": 1650000,
+  "debt": 1167139403,
+  "debt_hist": [
+   null,
+   null,
+   1167139403
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 15683715659,
+  "fin_cost": 19736064,
+  "fs": "OFS",
+  "liab": 1230089627,
+  "ni": -16612470,
+  "ocf": -16919526,
+  "op": -18761600,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 14000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "-",
+    "pct": 0.0,
+    "relation": "-",
+    "shares": null
+   }
+  ],
+  "total_pct": 0.0
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000067",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01989041",
+ "fs_interim": {
+  "assets": 16629875829,
+  "capital": 724000000,
+  "cash": 2499260858,
+  "cur_assets": 16629875829,
+  "cur_liab": 6600000,
+  "debt": 2560000000,
+  "debt_hist": [
+   null,
+   null,
+   2560000000
+  ],
+  "debt_items": [
+   "전환사채,총액"
+  ],
+  "equity": 14371592515,
+  "fin_cost": 50930065,
+  "fs": "OFS",
+  "liab": 2258283314,
+  "ni": 26000522,
+  "ocf": -39750902,
+  "op": -47038630,
+  "period": "2026 3Q",
+  "st_deposits": 14000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "주식회사 티에스인베스트먼트",
+    "pct": 2.76,
+    "relation": "본인",
+    "shares": 200000
+   }
+  ],
+  "total_pct": 2.76
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000915",
+ "pv": 4,
+ "treasury_shares": null
+}

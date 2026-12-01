@@ -1,0 +1,32 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260323000764",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-01T15:41+09:00",
+ "corp_code": "01229240",
+ "fs_annual": {},
+ "holders": {
+  "as_of": "2025-12-31",
+  "top": [
+   {
+    "name": "(주)꿈비",
+    "pct": 58.18,
+    "relation": "최대주주",
+    "shares": 2715155
+   },
+   {
+    "name": "나원석",
+    "pct": 27.87,
+    "relation": "등기임원",
+    "shares": 1300911
+   }
+  ],
+  "total_pct": 86.05
+ },
+ "latest_name": "[첨부정정]사업보고서 (2025.12)",
+ "latest_rcept": "20260323000764",
+ "pv": 4,
+ "treasury_shares": null
+}

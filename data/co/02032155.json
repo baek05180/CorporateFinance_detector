@@ -1,0 +1,52 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "02032155",
+ "fs_interim": {
+  "assets": 16341536489,
+  "capital": 721000000,
+  "cash": 308550188,
+  "cur_assets": 16341536489,
+  "cur_liab": 1000000,
+  "debt": 1957183464,
+  "debt_hist": [
+   null,
+   null,
+   1957183464
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 14342860921,
+  "fin_cost": 27259098,
+  "fs": "OFS",
+  "liab": 1998675568,
+  "ni": -215296074,
+  "ocf": -280747812,
+  "op": -281803490,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 16000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "㈜티에스인베스트",
+    "pct": 6.93,
+    "relation": "-",
+    "shares": 500000
+   },
+   {
+    "name": " 앤디스파트너스㈜",
+    "pct": 2.77,
+    "relation": "본인",
+    "shares": 200000
+   }
+  ],
+  "total_pct": 9.7
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261112000357",
+ "pv": 4,
+ "treasury_shares": null
+}

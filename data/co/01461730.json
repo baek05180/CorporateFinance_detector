@@ -1,0 +1,73 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01461730",
+ "fs_interim": {
+  "assets": 52119181196,
+  "capex": 141819754,
+  "capital": 11142730000,
+  "cash": 15526025662,
+  "cur_assets": 48565469306,
+  "cur_liab": 6586904308,
+  "debt": 1231849082,
+  "debt_hist": [
+   null,
+   480061943,
+   1231849082
+  ],
+  "debt_items": [
+   "비유동리스부채",
+   "유동리스부채"
+  ],
+  "equity": 39783586734,
+  "fin_cost": 2177717619,
+  "fs": "CFS",
+  "interest_paid": 80047511,
+  "liab": 12335594462,
+  "ni": 3018596630,
+  "ocf": 6932935056,
+  "op": 4501144559,
+  "period": "2026 3Q",
+  "revenue": 25882056543,
+  "st_deposits": 29800897000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "김준호",
+    "pct": 14.2,
+    "relation": "최대주주 본인",
+    "shares": 3164468
+   },
+   {
+    "name": "조현동",
+    "pct": 9.5,
+    "relation": "임원",
+    "shares": 2105620
+   },
+   {
+    "name": "변지윤",
+    "pct": 3.1,
+    "relation": "임원",
+    "shares": 690852
+   },
+   {
+    "name": "정창한",
+    "pct": 1.9,
+    "relation": "임원",
+    "shares": 426000
+   },
+   {
+    "name": "주식회사\n딜리셔스",
+    "pct": 0.8,
+    "relation": "자사주",
+    "shares": 181500
+   }
+  ],
+  "total_pct": 29.5
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000276",
+ "pv": 4,
+ "treasury_shares": null
+}

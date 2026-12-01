@@ -1,0 +1,44 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01586923",
+ "fs_interim": {
+  "assets": 34976176510,
+  "capex": 786439803,
+  "capital": 9380988500,
+  "cash": 22524095113,
+  "cur_assets": 30998769088,
+  "cur_liab": 3486152950,
+  "equity": 31275203481,
+  "fin_cost": 457772417,
+  "fs": "OFS",
+  "interest_paid": 17598796,
+  "liab": 3700973029,
+  "ni": -15120688501,
+  "ocf": -15832040512,
+  "op": -14636851718,
+  "period": "2026 3Q",
+  "revenue": 5119384988
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "이병환",
+    "pct": 20.47,
+    "relation": "최대주주\n (대표이사)",
+    "shares": 3841500
+   },
+   {
+    "name": "구본권",
+    "pct": 0.23,
+    "relation": "미등기임원",
+    "shares": 42822
+   }
+  ],
+  "total_pct": 20.7
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116002258",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,26 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260429001010",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-01T15:57+09:00",
+ "corp_code": "01188749",
+ "fs_annual": {},
+ "holders": {
+  "as_of": "2025-12-31",
+  "top": [
+   {
+    "name": "장영민",
+    "pct": 75.09,
+    "relation": "대표이사",
+    "shares": 8335603
+   }
+  ],
+  "total_pct": 75.09
+ },
+ "latest_name": "[첨부정정]사업보고서 (2025.12)",
+ "latest_rcept": "20260429001010",
+ "pv": 4,
+ "treasury_shares": 546771
+}

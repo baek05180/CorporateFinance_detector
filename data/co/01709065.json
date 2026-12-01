@@ -1,0 +1,74 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01709065",
+ "fs_interim": {
+  "assets": 56809818789,
+  "capex": 303418863,
+  "capital": 8896468000,
+  "cash": 33089723573,
+  "cur_assets": 52671460601,
+  "cur_liab": 8964398753,
+  "debt": 2469259260,
+  "debt_hist": [
+   null,
+   3662327242,
+   2469259260
+  ],
+  "debt_items": [
+   "단기차입금",
+   "비유동리스부채",
+   "유동리스부채"
+  ],
+  "equity": 47655286420,
+  "fin_cost": 116352610,
+  "fs": "CFS",
+  "interest_paid": 111217453,
+  "liab": 9154532369,
+  "ni": -8250793946,
+  "ocf": -8612453382,
+  "op": -8629481838,
+  "period": "2026 3Q",
+  "revenue": 14255628551,
+  "st_deposits": 7300000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "윤성호",
+    "pct": 10.27,
+    "relation": "최대주주",
+    "shares": 1824000
+   },
+   {
+    "name": "심상우",
+    "pct": 6.84,
+    "relation": "미등기임원",
+    "shares": 1216000
+   },
+   {
+    "name": "임용섭",
+    "pct": 6.84,
+    "relation": "미등기임원",
+    "shares": 1216000
+   },
+   {
+    "name": "박민수",
+    "pct": 1.09,
+    "relation": "등기임원",
+    "shares": 194300
+   },
+   {
+    "name": "허영신",
+    "pct": 0.68,
+    "relation": "등기임원",
+    "shares": 120000
+   }
+  ],
+  "total_pct": 25.72
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000202",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01802928",
+ "fs_interim": {
+  "assets": 34320657621,
+  "capex": 260156303,
+  "capital": 16225313000,
+  "cash": 2235080936,
+  "cur_assets": 19361959912,
+  "cur_liab": 2918563597,
+  "debt": 1068428938,
+  "debt_hist": [
+   null,
+   1695204453,
+   1068428938
+  ],
+  "debt_items": [
+   "비유동리스부채",
+   "비유동성기타차입금(사채제외)",
+   "유동리스부채",
+   "유동성기타차입금(사채제외)",
+   "유동성전환사채"
+  ],
+  "equity": 30185584252,
+  "fin_cost": 4517914574,
+  "fs": "CFS",
+  "interest_paid": 139841651,
+  "liab": 4135073369,
+  "ni": -14000508393,
+  "ocf": -9984638969,
+  "op": -9405083603,
+  "period": "2026 3Q",
+  "revenue": 3697593677,
+  "st_deposits": 8000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "주식회사 코스모앤컴퍼니",
+    "pct": 18.04,
+    "relation": "최대주주",
+    "shares": 5853248
+   },
+   {
+    "name": "오주영",
+    "pct": 10.13,
+    "relation": "발행사 대표이사",
+    "shares": 3288023
+   },
+   {
+    "name": "허경수",
+    "pct": 5.44,
+    "relation": "최대주주의 최대주주",
+    "shares": 1766701
+   },
+   {
+    "name": "AMERICA STRATEGIC INVESTMENT INC.",
+    "pct": 1.86,
+    "relation": "최대주주의 특수관계회사",
+    "shares": 602335
+   },
+   {
+    "name": "주식회사 디투에스원파트너스",
+    "pct": 1.56,
+    "relation": "최대주주의 특수관계회사",
+    "shares": 507000
+   },
+   {
+    "name": "BEREZIY EKATERINA",
+    "pct": 1.42,
+    "relation": "계열회사 임원",
+    "shares": 461441
+   }
+  ],
+  "total_pct": 40.27
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001376",
+ "pv": 4,
+ "treasury_shares": null
+}

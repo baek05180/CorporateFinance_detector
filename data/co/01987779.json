@@ -1,0 +1,47 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01987779",
+ "fs_interim": {
+  "assets": 13172463555,
+  "capital": 675000000,
+  "cash": 2168093674,
+  "cur_assets": 13168211824,
+  "cur_liab": 591400,
+  "debt": 1150000000,
+  "debt_hist": [
+   null,
+   null,
+   1150000000
+  ],
+  "debt_items": [
+   "전환사채,총액"
+  ],
+  "equity": 12193971629,
+  "fs": "OFS",
+  "interest": 21886387,
+  "interest_paid": 0,
+  "liab": 978491926,
+  "ni": -207047787,
+  "ocf": -210278326,
+  "op": -211518840,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 11000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "-",
+    "pct": 0.0,
+    "relation": "-",
+    "shares": null
+   }
+  ],
+  "total_pct": 0.0
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000634",
+ "pv": 4,
+ "treasury_shares": null
+}

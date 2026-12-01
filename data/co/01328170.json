@@ -1,0 +1,82 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260324000268",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-01T15:52+09:00",
+ "corp_code": "01328170",
+ "fs_annual": {
+  "amort": 48637000.0,
+  "assets": 20786027554,
+  "capex": 175029741,
+  "capital": 2256607500,
+  "cash": 60541257,
+  "cur_assets": 6175619897,
+  "cur_liab": 16173619465,
+  "debt": 14182160535,
+  "debt_hist": [
+   11585607348,
+   13617530201,
+   14182160535
+  ],
+  "debt_items": [
+   "단기차입금",
+   "유동성장기부채",
+   "장기차입금(사채포함),총액",
+   "전환사채"
+  ],
+  "dep": 400212000.0,
+  "dep_src": "notes",
+  "equity": 2013458657,
+  "fin_cost": 876086471,
+  "fs": "CFS",
+  "interest_paid": 685863714,
+  "liab": 18772568897,
+  "ni": -3692043148,
+  "ocf": -844764114,
+  "op": -1707738161,
+  "period": "2025 연간",
+  "revenue": 21134187903
+ },
+ "holders": {
+  "as_of": "2025-12-31",
+  "top": [
+   {
+    "name": "구자풍",
+    "pct": 17.84,
+    "relation": "본인",
+    "shares": 805000
+   },
+   {
+    "name": "박종호",
+    "pct": 2.21,
+    "relation": "공동보유자",
+    "shares": 100000
+   },
+   {
+    "name": "윤숙",
+    "pct": 1.11,
+    "relation": "공동보유자",
+    "shares": 50000
+   },
+   {
+    "name": "박병규",
+    "pct": 0.47,
+    "relation": "임원",
+    "shares": 21000
+   },
+   {
+    "name": "조승규",
+    "pct": 0.0,
+    "relation": "임원",
+    "shares": 0
+   }
+  ],
+  "total_pct": 21.63
+ },
+ "latest_name": "[첨부정정]사업보고서 (2025.12)",
+ "latest_rcept": "20260324000268",
+ "pv": 4,
+ "treasury_shares": null
+}

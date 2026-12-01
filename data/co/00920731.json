@@ -1,0 +1,80 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "00920731",
+ "fs_interim": {
+  "assets": 52997715094,
+  "capex": 576735140,
+  "capital": 1026088200,
+  "cash": 9884441238,
+  "cur_assets": 44968908702,
+  "cur_liab": 16383869343,
+  "debt": 8372631708,
+  "debt_hist": [
+   null,
+   8268287750,
+   8372631708
+  ],
+  "debt_items": [
+   "비유동리스부채",
+   "유동리스부채",
+   "유동성금융기관차입금(사채제외)"
+  ],
+  "equity": 34387160507,
+  "fin_cost": 436226686,
+  "fs": "OFS",
+  "interest_paid": 233381924,
+  "liab": 18610554587,
+  "ni": -4093042026,
+  "ocf": -2214840910,
+  "op": -3707871427,
+  "period": "2026 3Q",
+  "revenue": 10184944100,
+  "st_deposits": 25000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "진병욱",
+    "pct": 42.09,
+    "relation": "본인",
+    "shares": 4318336
+   },
+   {
+    "name": "유길상",
+    "pct": 9.87,
+    "relation": "등기임원",
+    "shares": 1012500
+   },
+   {
+    "name": "이수경",
+    "pct": 1.17,
+    "relation": "특수관계인",
+    "shares": 120000
+   },
+   {
+    "name": "남시현",
+    "pct": 0.06,
+    "relation": "미등기임원",
+    "shares": 6000
+   },
+   {
+    "name": "홍성국",
+    "pct": 0.05,
+    "relation": "미등기임원",
+    "shares": 5000
+   },
+   {
+    "name": "왕현호",
+    "pct": 0.04,
+    "relation": "미등기임원",
+    "shares": 3850
+   }
+  ],
+  "total_pct": 53.25
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000364",
+ "pv": 4,
+ "treasury_shares": null
+}

@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01963140",
+ "fs_interim": {
+  "assets": 11931919112,
+  "capital": 562000000,
+  "cash": 109021429,
+  "cur_assets": 11931919112,
+  "cur_liab": 107530,
+  "equity": 10667673924,
+  "fin_cost": 30797127,
+  "fs": "OFS",
+  "liab": 1264245188,
+  "ni": 76670617,
+  "ocf": -36169986,
+  "op": -36212360,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 11649995600
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "㈜에이씨피씨",
+    "pct": 10.68,
+    "relation": "본인",
+    "shares": 600000
+   }
+  ],
+  "total_pct": 10.68
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261112000420",
+ "pv": 4,
+ "treasury_shares": null
+}

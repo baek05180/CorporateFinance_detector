@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-01T15:28+09:00",
+ "corp_code": "00960234",
+ "fs_interim": {
+  "assets": 94424646678,
+  "capex": 4046776446,
+  "capital": 6295265500,
+  "cash": 1161413917,
+  "cur_assets": 57529117775,
+  "cur_liab": 47972978063,
+  "debt": 34967256590,
+  "debt_hist": [
+   null,
+   30907575559,
+   34967256590
+  ],
+  "debt_items": [
+   "단기차입금",
+   "비유동리스부채",
+   "유동리스부채",
+   "유동성장기차입금",
+   "장기차입금"
+  ],
+  "equity": 40210278340,
+  "fin_cost": 2452097078,
+  "fs": "OFS",
+  "interest_paid": 891013178,
+  "liab": 54214368338,
+  "ni": 11752267150,
+  "ocf": -1331799852,
+  "op": 11971997051,
+  "period": "2026 3Q",
+  "revenue": 61676153981,
+  "st_deposits": 443935027
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "장관섭",
+    "pct": 32.4,
+    "relation": "본인",
+    "shares": 4084537
+   },
+   {
+    "name": "김수진",
+    "pct": 8.7,
+    "relation": "자부",
+    "shares": 1091477
+   },
+   {
+    "name": "장하은",
+    "pct": 6.2,
+    "relation": "손주",
+    "shares": 783400
+   },
+   {
+    "name": "장하연",
+    "pct": 6.2,
+    "relation": "손주",
+    "shares": 783400
+   },
+   {
+    "name": "박계선",
+    "pct": 1.2,
+    "relation": "처",
+    "shares": 155237
+   },
+   {
+    "name": "조성열",
+    "pct": 0.6,
+    "relation": "등기임원",
+    "shares": 75000
+   }
+  ],
+  "total_pct": 55.9
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116001645",
+ "pv": 4,
+ "treasury_shares": null
+}

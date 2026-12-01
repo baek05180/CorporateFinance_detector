@@ -1,0 +1,57 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "02030166",
+ "fs_interim": {
+  "assets": 19740109529,
+  "capital": 905000000,
+  "cash": 84650339,
+  "cur_assets": 19740109529,
+  "cur_liab": 0,
+  "debt": 1584187669,
+  "debt_hist": [
+   null,
+   null,
+   1584187669
+  ],
+  "debt_items": [
+   "전환사채,순액"
+  ],
+  "equity": 17962960550,
+  "fin_cost": 58128042,
+  "fs": "OFS",
+  "liab": 1777148979,
+  "ni": -34188784,
+  "ocf": -41162921,
+  "op": -42139390,
+  "period": "2026 3Q",
+  "st_deposits": 19600000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "컴파파트너스(주)",
+    "pct": 5.52,
+    "relation": "본인",
+    "shares": 500000
+   },
+   {
+    "name": "(주)디에이밸류인베스트먼트",
+    "pct": 0.28,
+    "relation": "본인",
+    "shares": 25000
+   },
+   {
+    "name": "NH투자증권(주)",
+    "pct": 0.28,
+    "relation": "본인",
+    "shares": 25000
+   }
+  ],
+  "total_pct": 6.08
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001314",
+ "pv": 4,
+ "treasury_shares": null
+}

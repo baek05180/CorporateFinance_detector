@@ -1,0 +1,67 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01028933",
+ "fs_interim": {
+  "assets": 96429192363,
+  "capital": 5000000000,
+  "cash": 29768901172,
+  "cur_assets": 44851058692,
+  "cur_liab": 6033303184,
+  "equity": 84620501379,
+  "fin_cost": 497227158,
+  "fs": "CFS",
+  "interest_paid": 182564276,
+  "liab": 11808690984,
+  "ni": 5140020387,
+  "ocf": 11631376940,
+  "op": 6102650251,
+  "period": "2026 3Q",
+  "revenue": 35238481040
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "(주)에스에이치산하홀딩스",
+    "pct": 57.97,
+    "relation": "본인",
+    "shares": 5796520
+   },
+   {
+    "name": "(주)산하레미콘",
+    "pct": 19.56,
+    "relation": "계열회사",
+    "shares": 1955880
+   },
+   {
+    "name": "(주) 라우러스",
+    "pct": 1.28,
+    "relation": "계열회사",
+    "shares": 127680
+   },
+   {
+    "name": "박지원",
+    "pct": 0.68,
+    "relation": "최대주주의 특수관계인",
+    "shares": 67680
+   },
+   {
+    "name": "송명진",
+    "pct": 0.64,
+    "relation": "최대주주의 특수관계인",
+    "shares": 63880
+   },
+   {
+    "name": "박지혜",
+    "pct": 0.32,
+    "relation": "최대주주의 특수관계인",
+    "shares": 31680
+   }
+  ],
+  "total_pct": 81.05
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001457",
+ "pv": 4,
+ "treasury_shares": null
+}

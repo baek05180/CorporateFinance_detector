@@ -1,0 +1,46 @@
+{
+ "checked": "2026-12-01T15:29+09:00",
+ "corp_code": "01964246",
+ "fs_interim": {
+  "assets": 13953129098,
+  "capital": 631000000,
+  "cash": 1797007148,
+  "cur_assets": 13953129098,
+  "cur_liab": 0,
+  "debt": 1463421283,
+  "debt_hist": [
+   null,
+   1425607503,
+   1463421283
+  ],
+  "debt_items": [
+   "전환사채"
+  ],
+  "equity": 12451303216,
+  "fin_cost": 37813780,
+  "fs": "OFS",
+  "liab": 1501825882,
+  "ni": 84406875,
+  "ocf": -23440555,
+  "op": -24261392,
+  "period": "2026 3Q",
+  "revenue": 0,
+  "st_deposits": 12000000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "위벤처스(유)",
+    "pct": 4.75,
+    "relation": "최대주주",
+    "shares": 300000
+   }
+  ],
+  "total_pct": 4.75
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261112000141",
+ "pv": 4,
+ "treasury_shares": null
+}
