@@ -2827,7 +2827,7 @@
   "region": "경기도"
  },
  "005380": {
-  "ceo": "정의선, 무뇨스 바르셀로 호세 안토니오, 최영일(각자 대표이사)",
+  "ceo": "정의선, 무뇨스 바르셀로 호세 안토니오, 이승조(각자 대표이사)",
   "fiscal_month": "12월",
   "homepage": "http://www.hyundai.com",
   "industry": "자동차용 엔진 및 자동차 제조업",
@@ -11253,7 +11253,7 @@
   "region": "경기도"
  },
  "053350": {
-  "ceo": "김철균, 이응길(공동대표이사)",
+  "ceo": "이응길",
   "fiscal_month": "12월",
   "homepage": "http://www.initech.com",
   "industry": "소프트웨어 개발 및 공급업",
@@ -11495,7 +11495,7 @@
   "region": "경기도"
  },
  "054780": {
-  "ceo": "조지훈",
+  "ceo": "권오범",
   "fiscal_month": "12월",
   "homepage": "http://www.keyeast.co.kr",
   "industry": "영화, 비디오물, 방송프로그램 제작 및 배급업",
@@ -18645,7 +18645,7 @@
   "region": "경기도"
  },
  "148250": {
-  "ceo": "김강호",
+  "ceo": "김강호, 조규성 각자 대표이사",
   "fiscal_month": "12월",
   "homepage": "http://www.squaretech.co.kr",
   "industry": "전자부품 제조업",
@@ -18713,7 +18713,7 @@
  "150900": {
   "ceo": "조규곤",
   "fiscal_month": "12월",
-  "homepage": "http://www.fasoo.com",
+  "homepage": "http://www.fasoo.ai",
   "industry": "소프트웨어 개발 및 공급업",
   "listed": "2013-10-18",
   "market": "K",
@@ -20548,7 +20548,7 @@
   "region": "서울특별시"
  },
  "210540": {
-  "ceo": "박치웅",
+  "ceo": "주봉환",
   "fiscal_month": "12월",
   "homepage": "http://power.dy.co.kr",
   "industry": "특수 목적용 기계 제조업",
@@ -29412,17 +29412,6 @@
   "name": "엔알비",
   "products": "이동형 모듈러 임대 및 판매",
   "region": "전북특별자치도"
- },
- "475250": {
-  "ceo": "박태한",
-  "fiscal_month": "12월",
-  "homepage": "",
-  "industry": "금융 지원 서비스업",
-  "listed": "2024-04-24",
-  "market": "K",
-  "name": "하나33호스팩",
-  "products": "기업인수합병",
-  "region": "서울특별시"
  },
  "475400": {
   "ceo": "이성호",

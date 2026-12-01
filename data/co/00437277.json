@@ -27,7 +27,7 @@
    }
   ]
  },
- "checked": "2026-11-23T04:27+09:00",
+ "checked": "2026-12-01T12:01+09:00",
  "corp_code": "00437277",
  "fs_annual": {},
  "fs_interim": {},
@@ -43,8 +43,8 @@
   ],
   "total_pct": 25.96
  },
- "latest_name": "분기보고서 (2026.09)",
- "latest_rcept": "20261113000439",
+ "latest_name": "[기재정정]분기보고서 (2026.09)",
+ "latest_rcept": "20261126000434",
  "pv": 4,
  "treasury_shares": null
 }

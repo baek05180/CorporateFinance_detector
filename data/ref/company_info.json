@@ -70867,6 +70867,20 @@
   "stock_code": "476080",
   "stock_name": "M83"
  },
+ "01705740": {
+  "acc_mt": "12",
+  "adres": "경기도 수원시 영통구 광교로 145, 차세대융합기술연구원 비동 8층, 9층",
+  "ceo_nm": "구보성",
+  "checked": "2026-12-01T12:01+09:00",
+  "corp_cls": "K",
+  "corp_name": "엠비디(주)",
+  "est_dt": "20150122",
+  "hm_url": "www.mbdbiotech.com",
+  "induty_code": "271",
+  "jurir_no": "1345110252095",
+  "stock_code": "498150",
+  "stock_name": "엠비디"
+ },
  "01706703": {
   "acc_mt": "12",
   "adres": "서울특별시 강남구 선릉로 703 , 8층 (논현동, HS TOWER)",
