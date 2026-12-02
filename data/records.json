@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-02T18:07+09:00",
+  "data_updated": "2026-12-03T02:13+09:00",
   "last_daily": "2026-12-02T18:07+09:00"
  },
  "records": {
@@ -86238,8 +86238,8 @@
    "ytm": 3.0
   },
   "CB:00398701:13": {
-   "amended": false,
-   "amount": 200055000000,
+   "amended": true,
+   "amount": 266740000000,
    "board_dt": "2026-12-01",
    "captured_by": "watch",
    "confirmed": true,
@@ -86247,30 +86247,30 @@
    "corp_code": "00398701",
    "corp_name": "엘앤에프",
    "coupon": 4.875,
-   "dilution": 5.75,
+   "dilution": 7.57,
    "exercise_from": "2027-12-16",
    "exercise_to": "2031-12-05",
    "first_seen": "2026-12-02T17:27+09:00",
    "id": "CB:00398701:13",
    "lead": "Morgan Stanley & Co. International plc",
-   "maturity": "2031-12-01",
+   "maturity": "2031-12-15",
    "method_raw": "사모",
    "offering": "사모",
    "pay_dt": "2026-12-15",
-   "price": 85567,
+   "price": 86020,
    "purposes": {
-    "채무상환": 200055000000
+    "채무상환": 266740000000
    },
-   "rcept_dt": "2026-12-01",
-   "rcept_no": "20261201000440",
+   "rcept_dt": "2026-12-02",
+   "rcept_no": "20261202000450",
    "refix_floor": null,
    "series": "13",
-   "shares": 2337992,
+   "shares": 3079981,
    "source": "DART",
    "stock_code": "066970",
    "type": "CB",
-   "updated": "2026-12-02T17:27+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+   "updated": "2026-12-03T02:13+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
    "ytm": 4.875
   },
   "CB:00398701:3": {
