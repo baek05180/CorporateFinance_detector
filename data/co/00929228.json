@@ -1,0 +1,56 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260324000715",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-02T20:09+09:00",
+ "corp_code": "00929228",
+ "fs_annual": {},
+ "holders": {
+  "as_of": "2025-12-31",
+  "top": [
+   {
+    "name": "김동진",
+    "pct": 37.07,
+    "relation": "최대 주주",
+    "shares": 1460600
+   },
+   {
+    "name": "(주)금화피에스시",
+    "pct": 31.14,
+    "relation": "관계회사",
+    "shares": 1226655
+   },
+   {
+    "name": "김경태",
+    "pct": 10.58,
+    "relation": "특수관계인",
+    "shares": 417000
+   },
+   {
+    "name": "재단법인 금화장학회",
+    "pct": 10.0,
+    "relation": "계열회사",
+    "shares": 393970
+   },
+   {
+    "name": "송기영",
+    "pct": 2.96,
+    "relation": "특수관계인",
+    "shares": 116800
+   },
+   {
+    "name": "송범기",
+    "pct": 1.1,
+    "relation": "특수관계인",
+    "shares": 43200
+   }
+  ],
+  "total_pct": 93.97
+ },
+ "latest_name": "[첨부정정]사업보고서 (2025.12)",
+ "latest_rcept": "20260324000715",
+ "pv": 4,
+ "treasury_shares": null
+}

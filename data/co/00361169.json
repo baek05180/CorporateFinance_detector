@@ -1,0 +1,111 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260327001600",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-02T20:10+09:00",
+ "corp_code": "00361169",
+ "fs_annual": {
+  "assets": 86427992326,
+  "capex": 1544474357,
+  "capital": 10729624500,
+  "cash": 14755739410,
+  "cur_assets": 26134173186,
+  "cur_liab": 18762196793,
+  "debt": 665270848,
+  "debt_hist": [
+   640620451,
+   837554791,
+   665270848
+  ],
+  "debt_items": [
+   "리스부채",
+   "장기리스부채"
+  ],
+  "equity": 64688853208,
+  "fin_cost": 878059969,
+  "fs": "CFS",
+  "interest_paid": 73835423,
+  "liab": 21739139118,
+  "ni": 4662899834,
+  "ocf": 6453435232,
+  "op": 6726887202,
+  "period": "2025 연간",
+  "revenue": 36746209552
+ },
+ "fs_interim": {
+  "assets": 86514345025,
+  "capex": 200333159,
+  "capital": 10729624500,
+  "cash": 11064757501,
+  "cur_assets": 26540067052,
+  "cur_liab": 19156870460,
+  "debt": 634505749,
+  "debt_hist": [
+   null,
+   665270848,
+   634505749
+  ],
+  "debt_items": [
+   "리스부채",
+   "장기리스부채"
+  ],
+  "equity": 64422212580,
+  "fin_cost": 418005505,
+  "fs": "CFS",
+  "interest_paid": 33730839,
+  "liab": 22092132445,
+  "ni": 5633072450,
+  "ocf": 6516684553,
+  "op": 6707148454,
+  "period": "2026 3Q",
+  "revenue": 32391590846
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "신홍식",
+    "pct": 14.52,
+    "relation": "본인",
+    "shares": 2675764
+   },
+   {
+    "name": "오남경",
+    "pct": 0.43,
+    "relation": "동생의 처",
+    "shares": 78539
+   },
+   {
+    "name": "안군식",
+    "pct": 0.27,
+    "relation": "등기임원",
+    "shares": 48906
+   },
+   {
+    "name": "(재)영리더십미래재단",
+    "pct": 0.22,
+    "relation": "기타",
+    "shares": 40000
+   },
+   {
+    "name": "신재현",
+    "pct": 0.21,
+    "relation": "자",
+    "shares": 38070
+   },
+   {
+    "name": "신예나",
+    "pct": 0.12,
+    "relation": "녀",
+    "shares": 22517
+   }
+  ],
+  "total_pct": 15.8
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113001313",
+ "pv": 4,
+ "treasury_shares": 671891
+}
