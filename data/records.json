@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-01T19:22+09:00",
+  "data_updated": "2026-12-02T17:27+09:00",
   "last_daily": "2026-12-01T09:13+09:00"
  },
  "records": {
@@ -55476,16 +55476,16 @@
    "purposes": {
     "타법인증권": 10000000000
    },
-   "rcept_dt": "2026-11-25",
-   "rcept_no": "20261125000593",
+   "rcept_dt": "2026-12-02",
+   "rcept_no": "20261202000212",
    "refix_floor": null,
    "series": "5",
    "shares": 6587617,
    "source": "DART",
    "stock_code": "026910",
    "type": "CB",
-   "updated": "2026-11-26T05:29+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000593",
+   "updated": "2026-12-02T17:27+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000212",
    "ytm": 0.0
   },
   "CB:00104519:10": {
@@ -86220,6 +86220,42 @@
    "updated": "2026-11-27T05:12+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000731",
    "ytm": 3.0
+  },
+  "CB:00398701:13": {
+   "amended": false,
+   "amount": 200055000000,
+   "board_dt": "2026-12-01",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "Y",
+   "corp_code": "00398701",
+   "corp_name": "엘앤에프",
+   "coupon": 4.875,
+   "dilution": 5.75,
+   "exercise_from": "2027-12-16",
+   "exercise_to": "2031-12-05",
+   "first_seen": "2026-12-02T17:27+09:00",
+   "id": "CB:00398701:13",
+   "lead": "Morgan Stanley & Co. International plc",
+   "maturity": "2031-12-01",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-15",
+   "price": 85567,
+   "purposes": {
+    "채무상환": 200055000000
+   },
+   "rcept_dt": "2026-12-01",
+   "rcept_no": "20261201000440",
+   "refix_floor": null,
+   "series": "13",
+   "shares": 2337992,
+   "source": "DART",
+   "stock_code": "066970",
+   "type": "CB",
+   "updated": "2026-12-02T17:27+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+   "ytm": 4.875
   },
   "CB:00398701:3": {
    "amended": false,
@@ -331594,6 +331630,35 @@
    "updated": "2026-10-25T18:19+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907000075"
   },
+  "RIGHTS:00350020:20261202000067": {
+   "amended": false,
+   "amount": 5000000000,
+   "board_dt": "2026-12-02",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00350020",
+   "corp_name": "파인디앤씨",
+   "dilution": 15.76,
+   "first_seen": "2026-12-02T17:27+09:00",
+   "id": "RIGHTS:00350020:20261202000067",
+   "method": "제3자배정증자",
+   "new_common": 2000000,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 2500,
+   "purposes": {
+    "시설": 5000000000
+   },
+   "rcept_dt": "2026-12-02",
+   "rcept_no": "20261202000067",
+   "source": "DART",
+   "stock_code": "049120",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-02T17:27+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000067"
+  },
   "RIGHTS:00350048:20250115000247": {
    "amended": true,
    "amount": 4999998996,
@@ -360153,6 +360218,35 @@
    "updated": "2026-10-25T18:20+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014000461"
   },
+  "RIGHTS:01246742:20261202000180": {
+   "amended": false,
+   "amount": 999999779,
+   "board_dt": "2026-12-02",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "N",
+   "corp_code": "01246742",
+   "corp_name": "테크트랜스",
+   "dilution": 13.59,
+   "first_seen": "2026-12-02T17:27+09:00",
+   "id": "RIGHTS:01246742:20261202000180",
+   "method": "제3자배정증자",
+   "new_common": 2227171,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 100,
+   "purposes": {
+    "운영": 999999779
+   },
+   "rcept_dt": "2026-12-02",
+   "rcept_no": "20261202000180",
+   "source": "DART",
+   "stock_code": "258050",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-02T17:27+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000180"
+  },
   "RIGHTS:01250374:20260819000244": {
    "amended": true,
    "amount": 6999996640,
@@ -368107,6 +368201,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:28+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240109000038"
+  },
+  "RIGHTS:01437432:20261202000078": {
+   "amended": false,
+   "amount": 2999999224,
+   "board_dt": "2026-12-02",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01437432",
+   "corp_name": "디티앤씨알오",
+   "dilution": 16.44,
+   "first_seen": "2026-12-02T17:27+09:00",
+   "id": "RIGHTS:01437432:20261202000078",
+   "method": "일반공모증자",
+   "new_common": 2102312,
+   "new_other": null,
+   "offering": "공모",
+   "par_value": 500,
+   "purposes": {
+    "운영": 2999999224
+   },
+   "rcept_dt": "2026-12-02",
+   "rcept_no": "20261202000078",
+   "source": "DART",
+   "stock_code": "383930",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-02T17:27+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000078"
   },
   "RIGHTS:01437858:20260227004649": {
    "amended": true,
