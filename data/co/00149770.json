@@ -1,0 +1,87 @@
+{
+ "annual_name": "[첨부정정]사업보고서 (2025.12)",
+ "annual_rcept": "20260730000551",
+ "biz_retry": true,
+ "business": {},
+ "bv": 2,
+ "checked": "2026-12-04T00:16+09:00",
+ "corp_code": "00149770",
+ "fs_annual": {
+  "assets": 54994657695,
+  "capex": 29303860,
+  "capital": 3113565000,
+  "cash": 18119373,
+  "cur_assets": 9354242983,
+  "cur_liab": 1167171691,
+  "equity": 52007260586,
+  "fin_cost": 24838119,
+  "fs": "CFS",
+  "interest_paid": 2472986,
+  "liab": 2987397109,
+  "ni": -1115438841,
+  "ocf": 513496500,
+  "op": -1743958445,
+  "period": "2025 연간",
+  "revenue": 49592330053,
+  "st_deposits": 4166320000
+ },
+ "fs_interim": {
+  "assets": 52445929332,
+  "capex": 95148776,
+  "capital": 3113565000,
+  "cash": 28801732,
+  "cur_assets": 7801989145,
+  "cur_liab": 1562948106,
+  "equity": 49291840264,
+  "fin_cost": 18860420,
+  "fs": "CFS",
+  "interest_paid": 18860420,
+  "liab": 3154089068,
+  "ni": -1150276567,
+  "ocf": 29682281,
+  "op": -1265536419,
+  "period": "2026 3Q",
+  "revenue": 41273330049,
+  "st_deposits": 4670000000
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "한 상 열",
+    "pct": 17.09,
+    "relation": "최대주주",
+    "shares": 1064040
+   },
+   {
+    "name": "한 상 은",
+    "pct": 16.88,
+    "relation": "제",
+    "shares": 1051085
+   },
+   {
+    "name": "한 승 희",
+    "pct": 7.86,
+    "relation": "자",
+    "shares": 489520
+   },
+   {
+    "name": "한 석 희",
+    "pct": 7.7,
+    "relation": "조카",
+    "shares": 479520
+   },
+   {
+    "name": "한 조 희",
+    "pct": 0.35,
+    "relation": "자",
+    "shares": 21900
+   }
+  ],
+  "total_pct": 49.88
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261113000749",
+ "pv": 4,
+ "treasury_shares": 1793295
+}
