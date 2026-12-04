@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-03T22:08+09:00",
+  "data_updated": "2026-12-04T19:55+09:00",
   "last_daily": "2026-12-03T22:08+09:00"
  },
  "records": {
@@ -134642,16 +134642,16 @@
     "운영": 2592422092,
     "채무상환": 7407577908
    },
-   "rcept_dt": "2026-11-27",
-   "rcept_no": "20261127001986",
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000412",
    "refix_floor": null,
    "series": "1-1",
    "shares": 3691399,
    "source": "DART",
    "stock_code": null,
    "type": "CB",
-   "updated": "2026-11-28T04:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001986",
+   "updated": "2026-12-04T19:55+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000412",
    "ytm": null
   },
   "CB:01298806:1-2": {
@@ -136697,6 +136697,42 @@
    "type": "CB",
    "updated": "2026-10-26T09:26+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250924000459",
+   "ytm": 5.0
+  },
+  "CB:01327092:5": {
+   "amended": false,
+   "amount": 2000000000,
+   "board_dt": "2026-12-04",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01327092",
+   "corp_name": "라닉스",
+   "coupon": 0.0,
+   "dilution": 9.11,
+   "exercise_from": "2027-12-15",
+   "exercise_to": "2030-11-15",
+   "first_seen": "2026-12-04T19:55+09:00",
+   "id": "CB:01327092:5",
+   "lead": null,
+   "maturity": "2030-12-15",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-15",
+   "price": 1439,
+   "purposes": {
+    "운영": 2000000000
+   },
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000645",
+   "refix_floor": 1008,
+   "series": "5",
+   "shares": 1389854,
+   "source": "DART",
+   "stock_code": "317120",
+   "type": "CB",
+   "updated": "2026-12-04T19:55+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000645",
    "ytm": 5.0
   },
   "CB:01327746:3": {
@@ -317005,9 +317041,9 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260923000418"
   },
   "RIGHTS:00101044:20261203000419": {
-   "amended": false,
+   "amended": true,
    "amount": 1000000000,
-   "board_dt": "2026-12-03",
+   "board_dt": "2026-12-04",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "Y",
@@ -317020,18 +317056,19 @@
    "new_common": 1000000,
    "new_other": null,
    "offering": "공모",
+   "original_rcept": "20261203000419",
    "par_value": 500,
    "purposes": {
     "운영": 1000000000
    },
-   "rcept_dt": "2026-12-03",
-   "rcept_no": "20261203000419",
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000402",
    "source": "DART",
    "stock_code": "003060",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-03T22:04+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000419"
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000402"
   },
   "RIGHTS:00101257:20231116000305": {
    "amended": true,
@@ -322126,6 +322163,64 @@
    "type": "RIGHTS",
    "updated": "2026-12-03T22:04+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001964"
+  },
+  "RIGHTS:00130587:20261204000594": {
+   "amended": false,
+   "amount": 15099998232,
+   "board_dt": "2026-12-04",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00130587",
+   "corp_name": "서울전자통신",
+   "dilution": 59.74,
+   "first_seen": "2026-12-04T19:54+09:00",
+   "id": "RIGHTS:00130587:20261204000594",
+   "method": "제3자배정증자",
+   "new_common": 8314977,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 15099998232
+   },
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000594",
+   "source": "DART",
+   "stock_code": "027040",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000594"
+  },
+  "RIGHTS:00130587:20261204000597": {
+   "amended": false,
+   "amount": 14699998808,
+   "board_dt": "2026-12-04",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00130587",
+   "corp_name": "서울전자통신",
+   "dilution": 58.16,
+   "first_seen": "2026-12-04T19:54+09:00",
+   "id": "RIGHTS:00130587:20261204000597",
+   "method": "제3자배정증자",
+   "new_common": 8094713,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 14699998808
+   },
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000597",
+   "source": "DART",
+   "stock_code": "027040",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000597"
   },
   "RIGHTS:00131799:20240719000003": {
    "amended": false,
@@ -332232,9 +332327,9 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250217001708"
   },
   "RIGHTS:00356839:20261130001064": {
-   "amended": false,
+   "amended": true,
    "amount": 3999999968,
-   "board_dt": "2026-11-30",
+   "board_dt": "2026-12-04",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -332247,18 +332342,19 @@
    "new_common": 4008016,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261130001064",
    "par_value": 500,
    "purposes": {
     "운영": 3999999968
    },
-   "rcept_dt": "2026-11-30",
-   "rcept_no": "20261130001064",
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000532",
    "source": "DART",
    "stock_code": "054180",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-01T09:07+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001064"
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000532"
   },
   "RIGHTS:00357360:20250623000108": {
    "amended": true,
@@ -336259,6 +336355,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:18+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260513000522"
+  },
+  "RIGHTS:00450010:20261204000185": {
+   "amended": false,
+   "amount": 1999998520,
+   "board_dt": "2026-12-04",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "Y",
+   "corp_code": "00450010",
+   "corp_name": "씨티알모빌리티",
+   "dilution": 7.96,
+   "first_seen": "2026-12-04T19:54+09:00",
+   "id": "RIGHTS:00450010:20261204000185",
+   "method": "일반공모증자",
+   "new_common": 684931,
+   "new_other": null,
+   "offering": "공모",
+   "par_value": 500,
+   "purposes": {
+    "운영": 1999998520
+   },
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000185",
+   "source": "DART",
+   "stock_code": "308170",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000185"
   },
   "RIGHTS:00453442:20240416000353": {
    "amended": true,
@@ -341500,9 +341625,9 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000317"
   },
   "RIGHTS:00618410:20261126000966": {
-   "amended": false,
+   "amended": true,
    "amount": 4999999950,
-   "board_dt": "2026-11-26",
+   "board_dt": "2026-12-04",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
@@ -341515,18 +341640,19 @@
    "new_common": 7299270,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261126000966",
    "par_value": 500,
    "purposes": {
     "운영": 4999999950
    },
-   "rcept_dt": "2026-11-26",
-   "rcept_no": "20261126000966",
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000538",
    "source": "DART",
    "stock_code": "101000",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-27T00:47+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000966"
+   "updated": "2026-12-04T19:54+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000538"
   },
   "RIGHTS:00619640:20240709000054": {
    "amended": true,
@@ -372549,6 +372675,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-25T18:20+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022000116"
+  },
+  "RIGHTS:01579570:20261204000219": {
+   "amended": false,
+   "amount": 300000624,
+   "board_dt": "2026-12-04",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01579570",
+   "corp_name": "시큐레터",
+   "dilution": 1.99,
+   "first_seen": "2026-12-04T19:55+09:00",
+   "id": "RIGHTS:01579570:20261204000219",
+   "method": "제3자배정증자",
+   "new_common": 151976,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 300000624
+   },
+   "rcept_dt": "2026-12-04",
+   "rcept_no": "20261204000219",
+   "source": "DART",
+   "stock_code": "418250",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-04T19:55+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000219"
   },
   "RIGHTS:01583193:20250923000340": {
    "amended": true,
