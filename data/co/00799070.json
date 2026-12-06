@@ -25,7 +25,7 @@
    }
   ]
  },
- "checked": "2026-11-30T06:58+09:00",
+ "checked": "2026-12-07T07:03+09:00",
  "corp_code": "00799070",
  "fs_annual": {
   "amort": 17190682,
@@ -46,42 +46,44 @@
   "st_deposits": 369000000
  },
  "fs_interim": {
-  "amort": 8595341,
-  "assets": 1855579176,
-  "capital": 961471026,
-  "cash": 969404577,
-  "dep": 905391,
-  "equity": 1772392309,
-  "fin_cost": 96220,
+  "amort": 12893012,
+  "assets": 2102400663,
+  "capital": 1200503308,
+  "cash": 1218791331,
+  "cur_assets": 1737567024,
+  "cur_liab": 46037114,
+  "dep": 1346541,
+  "equity": 2020469205,
+  "fin_cost": 1922209,
   "fs": "CFS",
-  "liab": 83186867,
-  "ni": 19318571,
-  "ocf": 83878728,
-  "op": 20460691,
-  "period": "2026 반기",
-  "revenue": 146497108,
+  "liab": 81931458,
+  "ni": 28363185,
+  "ocf": 94223470,
+  "op": 31312011,
+  "period": "2026 3Q",
+  "revenue": 217098633,
   "st_deposits": 369000000
  },
  "holders": {
-  "as_of": "2026-06-30",
+  "as_of": "2026-09-30",
   "top": [
    {
     "name": "정소영",
-    "pct": 9.62,
+    "pct": 37.93,
     "relation": "최대주주 본인",
-    "shares": 1182071
+    "shares": 4196294
    },
    {
     "name": "정소웅",
-    "pct": 0.03,
+    "pct": 0.01,
     "relation": "친인척",
-    "shares": 4081
+    "shares": 816
    }
   ],
-  "total_pct": 9.65
+  "total_pct": 37.94
  },
- "latest_name": "반기보고서 (2026.06)",
- "latest_rcept": "20260831001518",
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261130001594",
  "pv": 4,
- "treasury_shares": 9114
+ "treasury_shares": 6232
 }

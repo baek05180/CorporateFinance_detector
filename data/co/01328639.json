@@ -25,7 +25,7 @@
    }
   ]
  },
- "checked": "2026-11-30T06:58+09:00",
+ "checked": "2026-12-07T07:03+09:00",
  "corp_code": "01328639",
  "fs_annual": {
   "amort": 59168,
@@ -58,65 +58,68 @@
   "st_deposits": 771000
  },
  "fs_interim": {
-  "amort": 31597,
-  "assets": 1521886022,
-  "capital": 313931855,
-  "cash": 685223294,
-  "debt": 203751119,
+  "amort": 47395,
+  "assets": 1707092226,
+  "capex": 32765763,
+  "capital": 482463044,
+  "cash": 733342514,
+  "cur_assets": 1143686721,
+  "cur_liab": 204539560,
+  "debt": 211850451,
   "debt_hist": [
    null,
    201425000,
-   203751119
+   211850451
   ],
   "debt_items": [
    "단기차입금",
    "유동성장기차입금",
-   "장기차입금"
+   "장기차입금(사채포함),총액"
   ],
-  "dep": 26618299,
-  "equity": 1216487831,
-  "fin_cost": 3803743,
+  "dep": 39883828,
+  "equity": 1382191565,
+  "fin_cost": 7427644,
   "fs": "CFS",
-  "interest_paid": 3410772,
-  "liab": 305398191,
-  "ni": 17040584,
-  "op": 39937017,
-  "period": "2026 반기",
-  "revenue": 436831792,
+  "interest_paid": 5164700,
+  "liab": 324900661,
+  "ni": 14213129,
+  "op": 46847723,
+  "period": "2026 3Q",
+  "revenue": 648439102,
   "st_deposits": 0
  },
  "holders": {
-  "as_of": "2026-06-30",
+  "as_of": "2026-09-30",
   "top": [
    {
-    "name": "왕정풍",
-    "pct": 25.69,
+    "name": "왕정풍(WANG TINGFENG)",
+    "pct": 45.62,
     "relation": "본인",
-    "shares": 3233007
+    "shares": 16233007
    },
    {
-    "name": "왕현도",
-    "pct": 15.93,
+    "name": "왕현도(WANG XIANTAO)",
+    "pct": 5.68,
     "relation": "제",
-    "shares": 2004411
+    "shares": 2022766
    },
    {
-    "name": "엽호파",
-    "pct": 3.06,
+    "name": "엽호파(YE HAOBO)",
+    "pct": 1.08,
     "relation": "사촌",
     "shares": 385241
    },
    {
-    "name": "엽순소",
-    "pct": 0.51,
+    "name": "엽순소(YE CHUNZHAO)",
+    "pct": 0.18,
     "relation": "고모부",
     "shares": 64206
    }
   ],
-  "total_pct": 45.2
+  "total_pct": 52.57
  },
- "latest_name": "반기보고서 (2026.06)",
- "latest_rcept": "20260831001473",
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261130001591",
  "pv": 4,
- "treasury_shares": 1566
+ "treasury_shares": null
 }

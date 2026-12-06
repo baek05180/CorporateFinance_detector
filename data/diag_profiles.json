@@ -7,9 +7,10 @@
   "with_band": 283,
   "with_rate": 0
  },
+ "budget_exhausted": true,
  "crno_matched": 0,
- "dart_calls": 258,
- "listed": 2771,
+ "dart_calls": 3847,
+ "listed": 2770,
  "mezz_docs": {
   "sec": 0,
   "todo": 0,
@@ -19,21 +20,21 @@
   "with_prem": 723
  },
  "mezz_events": {
-  "cands": 10,
+  "cands": 4,
   "live_corps": 954,
   "parsed": 0,
   "pending": 0,
-  "sec": 3,
+  "sec": 5,
   "todo": 0,
   "total": 2299
  },
- "price_hist_days": 122,
+ "price_hist_days": 121,
  "price_hist_fetched": 1,
  "prices": 2880,
- "profiles_done": 111,
- "profiles_fresh": 5054,
- "profiles_left": 0,
- "profiles_sec": 16,
+ "profiles_done": 1168,
+ "profiles_fresh": 2689,
+ "profiles_left": 1310,
+ "profiles_sec": 1690,
  "px_fetched": 1,
  "rights_docs": {
   "discount": 884,
@@ -46,11 +47,11 @@
   "todo": 0,
   "total": 1421
  },
- "run": "2026-12-06T05:48+09:00",
+ "run": "2026-12-07T05:50+09:00",
  "short_lnb": {
   "lnb_fetched": 1,
   "lnb_sample": null,
   "short_fetched": 0
  },
- "targets": 5165
+ "targets": 5167
 }

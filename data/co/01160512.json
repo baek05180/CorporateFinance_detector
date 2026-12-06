@@ -18,7 +18,7 @@
    }
   ]
  },
- "checked": "2026-11-30T06:58+09:00",
+ "checked": "2026-12-07T07:03+09:00",
  "corp_code": "01160512",
  "fs_annual": {
   "amort": 3506998,
@@ -50,60 +50,68 @@
   "revenue": 550151496
  },
  "fs_interim": {
-  "amort": 1227,
-  "assets": 2139504929,
+  "amort": 1874,
+  "assets": 2286415910,
   "capex": 17515,
-  "capital": 619273655,
-  "cash": 1634028905,
-  "debt": 194421397,
+  "capital": 728753479,
+  "cash": 1745962475,
+  "cur_assets": 2048904654,
+  "cur_liab": 266361117,
+  "debt": 199521339,
   "debt_hist": [
    null,
    192500240,
-   194421397
+   199521339
   ],
   "debt_items": [
    "단기차입금및기타금융부채",
    "유동성장기부채",
    "장기차입금(사채포함),총액"
   ],
-  "dep": 14609054,
-  "equity": 1889598803,
-  "fin_cost": 5969439,
+  "dep": 21886508,
+  "equity": 1998525225,
+  "fin_cost": 8689085,
   "fs": "CFS",
-  "interest_paid": 3456804,
-  "liab": 249906126,
-  "ni": 16447182,
-  "ocf": 11853449,
-  "op": -358020,
-  "period": "2026 반기",
-  "revenue": 238190634
+  "interest_paid": 5087335,
+  "liab": 287890685,
+  "ni": 23807611,
+  "ocf": 14155638,
+  "op": 6887259,
+  "period": "2026 3Q",
+  "revenue": 388739653
  },
  "holders": {
-  "as_of": "2026-06-30",
+  "as_of": "2026-09-30",
   "top": [
    {
-    "name": "후이훙위엔",
-    "pct": 25.43,
+    "name": "후이메이야",
+    "pct": 31.49,
     "relation": "본인",
-    "shares": 6500000
+    "shares": 4000000
+   },
+   {
+    "name": "후이훙위엔",
+    "pct": 10.23,
+    "relation": "친인척",
+    "shares": 1300000
    },
    {
     "name": "후이만킷",
-    "pct": 6.94,
-    "relation": "임원",
-    "shares": 1773338
+    "pct": 2.79,
+    "relation": "배우자",
+    "shares": 354667
    },
    {
     "name": "후이훙룬",
-    "pct": 3.91,
+    "pct": 1.57,
     "relation": "친인척",
-    "shares": 1000000
+    "shares": 200000
    }
   ],
-  "total_pct": 36.28
+  "total_pct": 46.09
  },
- "latest_name": "반기보고서 (2026.06)",
- "latest_rcept": "20260831001536",
+ "latest_name": "[기재정정]분기보고서 (2026.09)",
+ "latest_rcept": "20261201000236",
  "pv": 4,
- "treasury_shares": 2958
+ "treasury_shares": null
 }
