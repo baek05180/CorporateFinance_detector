@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-05T05:03+09:00",
+  "data_updated": "2026-12-07T11:58+09:00",
   "last_daily": "2026-12-05T05:03+09:00"
  },
  "records": {
@@ -347054,7 +347054,7 @@
   "RIGHTS:00923826:20261012000070": {
    "amended": true,
    "amount": 2999996685,
-   "board_dt": "2026-10-12",
+   "board_dt": "2026-12-07",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -347067,18 +347067,19 @@
    "new_common": 1514385,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261012000070",
    "par_value": 500,
    "purposes": {
     "운영": 2999996685
    },
-   "rcept_dt": "2026-10-12",
-   "rcept_no": "20261012000070",
+   "rcept_dt": "2026-12-07",
+   "rcept_no": "20261207000055",
    "source": "DART",
    "stock_code": "178780",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-10-25T18:19+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000070"
+   "updated": "2026-12-07T11:58+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000055"
   },
   "RIGHTS:00933504:20240607000252": {
    "amended": false,
