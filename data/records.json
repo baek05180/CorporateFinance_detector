@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-08T09:41+09:00",
+  "data_updated": "2026-12-08T17:50+09:00",
   "last_daily": "2026-12-08T09:41+09:00"
  },
  "records": {
@@ -100240,37 +100240,37 @@
   "CB:00602279:6": {
    "amended": true,
    "amount": 10000000000,
-   "board_dt": "2026-11-25",
+   "board_dt": "2026-12-08",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "00602279",
    "corp_name": "그린플러스",
    "coupon": 2.0,
-   "dilution": 17.23,
-   "exercise_from": "2027-12-09",
-   "exercise_to": "2029-11-09",
+   "dilution": 18.0,
+   "exercise_from": "2028-01-15",
+   "exercise_to": "2029-12-15",
    "first_seen": "2026-10-27T07:23+09:00",
    "id": "CB:00602279:6",
    "lead": null,
-   "maturity": "2029-12-09",
+   "maturity": "2030-01-15",
    "method_raw": "사모",
    "offering": "사모",
-   "pay_dt": "2026-12-09",
-   "price": 4294,
+   "pay_dt": "2027-01-15",
+   "price": 4073,
    "purposes": {
     "채무상환": 10000000000
    },
-   "rcept_dt": "2026-11-25",
-   "rcept_no": "20261125000689",
-   "refix_floor": 3006,
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000292",
+   "refix_floor": 2852,
    "series": "6",
-   "shares": 2328830,
+   "shares": 2455192,
    "source": "DART",
    "stock_code": "186230",
    "type": "CB",
-   "updated": "2026-11-26T05:29+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000689",
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000292",
    "ytm": 8.0
   },
   "CB:00604028:1": {
@@ -114936,6 +114936,40 @@
    "updated": "2026-10-26T09:23+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240502000567",
    "ytm": 3.0
+  },
+  "CB:00989664:-": {
+   "amended": true,
+   "amount": null,
+   "board_dt": "2026-12-08",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00989664",
+   "corp_name": "코아스템켐온",
+   "coupon": null,
+   "dilution": null,
+   "exercise_from": null,
+   "exercise_to": null,
+   "first_seen": "2026-12-08T17:50+09:00",
+   "id": "CB:00989664:-",
+   "lead": null,
+   "maturity": null,
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": null,
+   "price": null,
+   "purposes": {},
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000319",
+   "refix_floor": null,
+   "series": "-",
+   "shares": null,
+   "source": "DART",
+   "stock_code": "166480",
+   "type": "CB",
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000319",
+   "ytm": null
   },
   "CB:00989664:5": {
    "amended": false,
@@ -136773,7 +136807,7 @@
    "ytm": 5.0
   },
   "CB:01327092:5": {
-   "amended": false,
+   "amended": true,
    "amount": 2000000000,
    "board_dt": "2026-12-04",
    "captured_by": "watch",
@@ -136796,16 +136830,16 @@
    "purposes": {
     "운영": 2000000000
    },
-   "rcept_dt": "2026-12-04",
-   "rcept_no": "20261204000645",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000355",
    "refix_floor": 1008,
    "series": "5",
    "shares": 1389854,
    "source": "DART",
    "stock_code": "317120",
    "type": "CB",
-   "updated": "2026-12-04T19:55+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000645",
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000355",
    "ytm": 5.0
   },
   "CB:01327746:3": {
@@ -141660,6 +141694,42 @@
    "updated": "2026-10-28T16:38+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000277",
    "ytm": 2.0
+  },
+  "CB:01416642:5": {
+   "amended": false,
+   "amount": 15000000000,
+   "board_dt": "2026-12-08",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01416642",
+   "corp_name": "다보링크",
+   "coupon": 0.0,
+   "dilution": 89.08,
+   "exercise_from": "2027-12-28",
+   "exercise_to": "2029-11-28",
+   "first_seen": "2026-12-08T17:50+09:00",
+   "id": "CB:01416642:5",
+   "lead": null,
+   "maturity": "2029-12-28",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-28",
+   "price": 314,
+   "purposes": {
+    "채무상환": 15000000000
+   },
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000350",
+   "refix_floor": 314,
+   "series": "5",
+   "shares": 47770700,
+   "source": "DART",
+   "stock_code": "340360",
+   "type": "CB",
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000350",
+   "ytm": 0.0
   },
   "CB:01423837:10": {
    "amended": true,
@@ -320998,33 +321068,34 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001636"
   },
   "RIGHTS:00122825:20261127001690": {
-   "amended": false,
-   "amount": 3500000000,
-   "board_dt": "2026-11-27",
+   "amended": true,
+   "amount": 2900000000,
+   "board_dt": "2026-12-08",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00122825",
    "corp_name": "프리티",
-   "dilution": 7.89,
+   "dilution": 6.54,
    "first_seen": "2026-11-28T04:59+09:00",
    "id": "RIGHTS:00122825:20261127001690",
    "method": "제3자배정증자",
-   "new_common": 1400000,
+   "new_common": 1160000,
    "new_other": null,
    "offering": "사모·주주배정",
+   "original_rcept": "20261127001690",
    "par_value": 2500,
    "purposes": {
-    "운영": 3500000000
+    "운영": 2900000000
    },
-   "rcept_dt": "2026-11-27",
-   "rcept_no": "20261127001690",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000245",
    "source": "DART",
    "stock_code": "006490",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-28T04:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001690"
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000245"
   },
   "RIGHTS:00123143:20241104000241": {
    "amended": false,
@@ -328649,7 +328720,7 @@
   "RIGHTS:00252269:20260929000566": {
    "amended": true,
    "amount": 10267500000,
-   "board_dt": "2026-10-27",
+   "board_dt": "2026-12-08",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -328667,14 +328738,14 @@
    "purposes": {
     "운영": 10267500000
    },
-   "rcept_dt": "2026-10-27",
-   "rcept_no": "20261027000237",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000255",
    "source": "DART",
    "stock_code": "038880",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-10-27T16:41+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000237"
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000255"
   },
   "RIGHTS:00252269:20261027000237": {
    "amended": true,
@@ -330388,9 +330459,9 @@
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240613000116"
   },
   "RIGHTS:00302582:20261126000566": {
-   "amended": false,
+   "amended": true,
    "amount": 2999999376,
-   "board_dt": "2026-11-26",
+   "board_dt": "2026-12-08",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -330403,18 +330474,19 @@
    "new_common": 2516778,
    "new_other": null,
    "offering": "공모",
+   "original_rcept": "20261126000566",
    "par_value": 500,
    "purposes": {
     "운영": 2999999376
    },
-   "rcept_dt": "2026-11-26",
-   "rcept_no": "20261126000566",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000223",
    "source": "DART",
    "stock_code": "071850",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-27T05:12+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000566"
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000223"
   },
   "RIGHTS:00303703:20260722000443": {
    "amended": true,
@@ -340515,7 +340587,7 @@
   "RIGHTS:00602279:20261026000393": {
    "amended": true,
    "amount": 9999995500,
-   "board_dt": "2026-10-27",
+   "board_dt": "2026-12-08",
    "captured_by": "watch",
    "confirmed": false,
    "corp_cls": "K",
@@ -340533,14 +340605,14 @@
    "purposes": {
     "채무상환": 9999995500
    },
-   "rcept_dt": "2026-10-27",
-   "rcept_no": "20261027000191",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000297",
    "source": "DART",
    "stock_code": "186230",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-10-27T15:16+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000191"
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000297"
   },
   "RIGHTS:00602279:20261027000191": {
    "amended": true,
@@ -344479,33 +344551,33 @@
   },
   "RIGHTS:00781202:20261012000509": {
    "amended": true,
-   "amount": 9999999090,
-   "board_dt": "2026-11-19",
+   "amount": 118093400,
+   "board_dt": "2026-12-08",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "00781202",
    "corp_name": "파이온엑스",
-   "dilution": 178.47,
+   "dilution": 2.14,
    "first_seen": "2026-10-25T18:19+09:00",
    "id": "RIGHTS:00781202:20261012000509",
-   "method": "제3자배정증자",
-   "new_common": 9416195,
+   "method": "일반공모증자",
+   "new_common": 112900,
    "new_other": null,
-   "offering": "사모·주주배정",
+   "offering": "공모",
    "original_rcept": "20261012000509",
-   "par_value": 206,
+   "par_value": 205,
    "purposes": {
-    "운영": 9999999090
+    "운영": 118093400
    },
-   "rcept_dt": "2026-11-19",
-   "rcept_no": "20261119000263",
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000041",
    "source": "DART",
    "stock_code": "900100",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-19T16:50+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000263"
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000041"
   },
   "RIGHTS:00781202:20261019000322": {
    "amended": true,
@@ -347719,6 +347791,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:22+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251127000793"
+  },
+  "RIGHTS:00945457:20261208000313": {
+   "amended": false,
+   "amount": 5000000940,
+   "board_dt": "2026-12-08",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00945457",
+   "corp_name": "아이진",
+   "dilution": 7.79,
+   "first_seen": "2026-12-08T17:50+09:00",
+   "id": "RIGHTS:00945457:20261208000313",
+   "method": "제3자배정증자",
+   "new_common": 3367004,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 5000000940
+   },
+   "rcept_dt": "2026-12-08",
+   "rcept_no": "20261208000313",
+   "source": "DART",
+   "stock_code": "185490",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-08T17:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000313"
   },
   "RIGHTS:00946030:20251105000069": {
    "amended": true,
