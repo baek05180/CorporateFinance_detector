@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-07T11:58+09:00",
+  "data_updated": "2026-12-08T09:17+09:00",
   "last_daily": "2026-12-05T05:03+09:00"
  },
  "records": {
@@ -109929,7 +109929,7 @@
    "ytm": 2.0
   },
   "CB:00843900:4": {
-   "amended": false,
+   "amended": true,
    "amount": 15000000000,
    "board_dt": "2026-11-27",
    "captured_by": "daily",
@@ -109952,16 +109952,16 @@
    "purposes": {
     "타법인증권": 15000000000
    },
-   "rcept_dt": "2026-11-27",
-   "rcept_no": "20261127001910",
+   "rcept_dt": "2026-12-07",
+   "rcept_no": "20261207000461",
    "refix_floor": null,
    "series": "4",
    "shares": 6063055,
    "source": "DART",
    "stock_code": "191410",
    "type": "CB",
-   "updated": "2026-11-28T04:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001910",
+   "updated": "2026-12-08T09:17+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
    "ytm": 0.0
   },
   "CB:00861720:-": {
