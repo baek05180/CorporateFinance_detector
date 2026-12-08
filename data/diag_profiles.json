@@ -9,32 +9,33 @@
  },
  "budget_exhausted": true,
  "crno_matched": 0,
- "dart_calls": 3847,
- "listed": 2770,
+ "dart_calls": 1227,
+ "listed": 2768,
  "mezz_docs": {
-  "sec": 0,
-  "todo": 0,
-  "total": 1302,
+  "sec": 373,
+  "todo": 6,
+  "total": 1308,
   "with_call": 539,
   "with_inv": 1250,
   "with_prem": 723
  },
  "mezz_events": {
-  "cands": 4,
+  "cands": 0,
   "live_corps": 954,
   "parsed": 0,
   "pending": 0,
-  "sec": 5,
+  "sec": 73,
   "todo": 0,
-  "total": 2299
+  "total": 2308
  },
- "price_hist_days": 121,
+ "mezz_events_list_error": "list 호출 실패: HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/list.json?bgn_",
+ "price_hist_days": 122,
  "price_hist_fetched": 1,
- "prices": 2880,
- "profiles_done": 1168,
- "profiles_fresh": 2689,
- "profiles_left": 1310,
- "profiles_sec": 1690,
+ "prices": 2879,
+ "profiles_done": 0,
+ "profiles_fresh": 2166,
+ "profiles_left": 2999,
+ "profiles_sec": 4772,
  "px_fetched": 1,
  "rights_docs": {
   "discount": 884,
@@ -42,16 +43,25 @@
   "list_dt": 1048,
   "pay_dt": 1319,
   "record_dt": 186,
-  "sec": 0,
+  "sec": 746,
   "sub_from": 253,
-  "todo": 0,
-  "total": 1421
+  "todo": 8,
+  "total": 1429
  },
- "run": "2026-12-07T05:50+09:00",
+ "run": "2026-12-08T11:28+09:00",
  "short_lnb": {
-  "lnb_fetched": 1,
-  "lnb_sample": null,
-  "short_fetched": 0
+  "lnb_fetched": 3,
+  "lnb_sample": {
+   "balnStckAmt": "37061961300",
+   "balnStckCnt": "564109",
+   "basDt": "20261207",
+   "cclStckCnt": "3128",
+   "mrktClsfNm": "코스피",
+   "rdptStckCnt": "3445",
+   "stckItmsCd": "009450",
+   "stckItmsNm": "경동나비엔"
+  },
+  "short_fetched": 2
  },
- "targets": 5167
+ "targets": 5165
 }
