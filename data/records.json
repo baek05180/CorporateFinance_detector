@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-09T15:23+09:00",
+  "data_updated": "2026-12-09T17:15+09:00",
   "last_daily": "2026-12-09T07:36+09:00"
  },
  "records": {
@@ -141700,7 +141700,7 @@
    "ytm": 2.0
   },
   "CB:01416642:5": {
-   "amended": false,
+   "amended": true,
    "amount": 15000000000,
    "board_dt": "2026-12-08",
    "captured_by": "watch",
@@ -141723,16 +141723,16 @@
    "purposes": {
     "채무상환": 15000000000
    },
-   "rcept_dt": "2026-12-08",
-   "rcept_no": "20261208000350",
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000381",
    "refix_floor": 314,
    "series": "5",
    "shares": 47770700,
    "source": "DART",
    "stock_code": "340360",
    "type": "CB",
-   "updated": "2026-12-08T17:50+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000350",
+   "updated": "2026-12-09T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000381",
    "ytm": 0.0
   },
   "CB:01423837:10": {
@@ -364000,6 +364000,36 @@
    "updated": "2026-10-26T09:26+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241030000349"
   },
+  "RIGHTS:01310463:20261209000334": {
+   "amended": false,
+   "amount": 70840000000,
+   "board_dt": "2026-12-09",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "E",
+   "corp_code": "01310463",
+   "corp_name": "민간임대허브제5호위탁관리부동산투자회사",
+   "dilution": 25.52,
+   "first_seen": "2026-12-09T17:15+09:00",
+   "id": "RIGHTS:01310463:20261209000334",
+   "method": "주주배정증자",
+   "new_common": 708400,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 10000,
+   "purposes": {
+    "운영": 3000000000,
+    "타법인증권": 67840000000
+   },
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000334",
+   "source": "DART",
+   "stock_code": null,
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-09T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000334"
+  },
   "RIGHTS:01310515:20251209000275": {
    "amended": false,
    "amount": 72470000000,
@@ -364115,6 +364145,36 @@
    "type": "RIGHTS",
    "updated": "2026-10-25T18:20+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000247"
+  },
+  "RIGHTS:01310515:20261209000322": {
+   "amended": false,
+   "amount": 13420000000,
+   "board_dt": "2026-12-09",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "E",
+   "corp_code": "01310515",
+   "corp_name": "민간임대허브제4호위탁관리부동산투자회사",
+   "dilution": 1.92,
+   "first_seen": "2026-12-09T17:15+09:00",
+   "id": "RIGHTS:01310515:20261209000322",
+   "method": "주주배정증자",
+   "new_common": 134200,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 10000,
+   "purposes": {
+    "운영": 2000000000,
+    "타법인증권": 11420000000
+   },
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000322",
+   "source": "DART",
+   "stock_code": null,
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-09T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000322"
   },
   "RIGHTS:01311286:20250214002090": {
    "amended": false,
