@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-09T07:36+09:00",
+  "data_updated": "2026-12-09T15:23+09:00",
   "last_daily": "2026-12-09T07:36+09:00"
  },
  "records": {
@@ -150494,6 +150494,43 @@
    "updated": "2026-10-26T09:13+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260306000988",
    "ytm": 0.0
+  },
+  "EB:00152862:260": {
+   "amended": false,
+   "amount": 100000000000,
+   "board_dt": "2026-12-09",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "Y",
+   "corp_code": "00152862",
+   "corp_name": "코오롱",
+   "coupon": 0.0,
+   "dilution": null,
+   "exchange_target": "코오롱티슈진(주) KDR",
+   "exercise_from": "2027-03-02",
+   "exercise_to": "2032-01-26",
+   "first_seen": "2026-12-09T15:23+09:00",
+   "id": "EB:00152862:260",
+   "lead": null,
+   "maturity": "2032-02-26",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2027-02-26",
+   "price": 8731,
+   "purposes": {
+    "채무상환": 100000000000
+   },
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000069",
+   "refix_floor": null,
+   "series": "260",
+   "shares": 11453441,
+   "source": "DART",
+   "stock_code": "002020",
+   "type": "EB",
+   "updated": "2026-12-09T15:23+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
+   "ytm": 1.0
   },
   "EB:00153393:-": {
    "amended": true,
@@ -319035,6 +319072,35 @@
    "updated": "2026-10-26T09:10+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250806000236"
   },
+  "RIGHTS:00109019:20261209000182": {
+   "amended": false,
+   "amount": 20000000000,
+   "board_dt": "2026-12-09",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "E",
+   "corp_code": "00109019",
+   "corp_name": "아이엠뱅크",
+   "dilution": 0.27,
+   "first_seen": "2026-12-09T15:23+09:00",
+   "id": "RIGHTS:00109019:20261209000182",
+   "method": "주주배정증자",
+   "new_common": 400000,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 5000,
+   "purposes": {
+    "운영": 20000000000
+   },
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000182",
+   "source": "DART",
+   "stock_code": "005270",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-09T15:23+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000182"
+  },
   "RIGHTS:00109286:20251126000696": {
    "amended": false,
    "amount": 20200006560,
@@ -321045,7 +321111,7 @@
   "RIGHTS:00122825:20261127001636": {
    "amended": true,
    "amount": 2900000000,
-   "board_dt": "2026-12-08",
+   "board_dt": "2026-12-09",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "Y",
@@ -321063,14 +321129,14 @@
    "purposes": {
     "운영": 2900000000
    },
-   "rcept_dt": "2026-12-08",
-   "rcept_no": "20261208000245",
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000074",
    "source": "DART",
    "stock_code": "006490",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-09T07:26+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000245"
+   "updated": "2026-12-09T15:23+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000074"
   },
   "RIGHTS:00122825:20261127001690": {
    "amended": true,
@@ -341408,33 +341474,33 @@
   },
   "RIGHTS:00615723:20260724000529": {
    "amended": true,
-   "amount": 1999999575,
-   "board_dt": "2026-11-20",
+   "amount": 1999997760,
+   "board_dt": "2026-12-09",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "00615723",
    "corp_name": "MSDI",
-   "dilution": 3.51,
+   "dilution": 4.34,
    "first_seen": "2026-10-26T09:20+09:00",
    "id": "RIGHTS:00615723:20260724000529",
    "method": "제3자배정증자",
-   "new_common": 709975,
+   "new_common": 877192,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20260724000529",
    "par_value": 1000,
    "purposes": {
-    "운영": 1999999575
+    "운영": 1999997760
    },
-   "rcept_dt": "2026-11-20",
-   "rcept_no": "20261120000590",
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000141",
    "source": "DART",
    "stock_code": "123010",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-11-20T18:38+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000590"
+   "updated": "2026-12-09T15:23+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000141"
   },
   "RIGHTS:00615723:20261013000136": {
    "amended": true,
@@ -361141,6 +361207,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:25+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260306000980"
+  },
+  "RIGHTS:01245062:20261209000047": {
+   "amended": false,
+   "amount": 99999984640,
+   "board_dt": "2026-12-09",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01245062",
+   "corp_name": "코오롱티슈진",
+   "dilution": 13.39,
+   "first_seen": "2026-12-09T15:23+09:00",
+   "id": "RIGHTS:01245062:20261209000047",
+   "method": "제3자배정증자",
+   "new_common": 2290688,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 0,
+   "purposes": {
+    "운영": 99999984640
+   },
+   "rcept_dt": "2026-12-09",
+   "rcept_no": "20261209000047",
+   "source": "DART",
+   "stock_code": "950160",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-09T15:23+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047"
   },
   "RIGHTS:01246034:20231101000249": {
    "amended": true,
