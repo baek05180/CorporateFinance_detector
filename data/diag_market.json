@@ -1,8 +1,8 @@
 {
  "demand": {
   "parsed": 0,
-  "sec": 1,
-  "todo": 1,
+  "sec": 0,
+  "todo": 0,
   "total": 87
  },
  "kofia": {
@@ -15,25 +15,25 @@
   "trades_new": 0
  },
  "mezz_events": {
-  "cands": 12,
+  "cands": 16,
   "live_corps": 954,
-  "parsed": 3,
+  "parsed": 4,
   "pending": 0,
-  "sec": 8,
-  "todo": 3,
-  "total": 2311
+  "sec": 15,
+  "todo": 4,
+  "total": 2315
  },
  "rates": {
-  "aa3": 731,
+  "aa3": 732,
   "base": 1093,
-  "bbb3": 731,
-  "cp91": 731,
+  "bbb3": 732,
+  "cp91": 732,
   "ffr_hi": 1095,
   "ffr_lo": 1095,
-  "ktb10": 731,
-  "ktb3": 731,
-  "ktb5": 731,
-  "ust10": 746,
-  "ust2": 746
+  "ktb10": 732,
+  "ktb3": 732,
+  "ktb5": 732,
+  "ust10": 747,
+  "ust2": 747
  }
 }
