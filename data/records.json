@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-10T19:08+09:00",
+  "data_updated": "2026-12-11T13:06+09:00",
   "last_daily": "2026-12-10T10:44+09:00"
  },
  "records": {
@@ -339398,6 +339398,37 @@
    "type": "RIGHTS",
    "updated": "2026-10-25T18:19+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260804000545"
+  },
+  "RIGHTS:00545734:20261211000003": {
+   "amended": false,
+   "amount": 7999999920,
+   "board_dt": "2026-12-11",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00545734",
+   "corp_name": "아미코젠",
+   "dilution": 10.19,
+   "first_seen": "2026-12-11T13:06+09:00",
+   "id": "RIGHTS:00545734:20261211000003",
+   "method": "제3자배정증자",
+   "new_common": 7200720,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "기타": 2000000000,
+    "운영": 600000000,
+    "채무상환": 5399999920
+   },
+   "rcept_dt": "2026-12-11",
+   "rcept_no": "20261211000003",
+   "source": "DART",
+   "stock_code": "092040",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-11T13:06+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003"
   },
   "RIGHTS:00545929:20261016000373": {
    "amended": true,
