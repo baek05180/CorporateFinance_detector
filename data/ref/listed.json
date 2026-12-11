@@ -3797,7 +3797,7 @@
  "007820": {
   "ceo": "강동준",
   "fiscal_month": "12월",
-  "homepage": "http://www.smck.com",
+  "homepage": "http://www.mxrobotics.co.kr/",
   "industry": "일반 목적용 기계 제조업",
   "listed": "2011-11-08",
   "market": "K",
@@ -4112,6 +4112,17 @@
   "name": "대양금속",
   "products": "스테인레스 냉연강판 제조",
   "region": "충청남도"
+ },
+ "0091L0": {
+  "ceo": "이성권",
+  "fiscal_month": "12월",
+  "homepage": "http://www.enki.co.kr",
+  "industry": "소프트웨어 개발 및 공급업",
+  "listed": "2026-12-11",
+  "market": "K",
+  "name": "엔키화이트햇",
+  "products": "OFFen(올인원 오펜시브 보안 제품)",
+  "region": "서울특별시"
  },
  "0091W0": {
   "ceo": "김인한",
@@ -6844,7 +6855,7 @@
  "0220W0": {
   "ceo": "김형조",
   "fiscal_month": "12월",
-  "homepage": "http://www.hanwhamachinerynserviceholdings.com",
+  "homepage": "http://www.hanwhamachinerynserviceholdings.co.kr",
   "industry": "기타 금융업",
   "listed": "2026-08-25",
   "market": "Y",
@@ -11413,7 +11424,7 @@
   "industry": "선박 및 보트 건조업",
   "listed": "2001-10-16",
   "market": "K",
-  "name": "메디콕스",
+  "name": "중앙오션",
   "products": "XML/SGML 관련 제품 및 솔루션",
   "region": "서울특별시"
  },
@@ -15246,7 +15257,7 @@
   "region": "경기도"
  },
  "092040": {
-  "ceo": "표쩌",
+  "ceo": "한창영",
   "fiscal_month": "12월",
   "homepage": "http://www.amicogen.com",
   "industry": "기타 식품 제조업",
@@ -16181,7 +16192,7 @@
   "region": "경상남도"
  },
  "101000": {
-  "ceo": "송병권, 김인겸 (각자 대표이사)",
+  "ceo": "송병권(단독대표)",
   "fiscal_month": "12월",
   "homepage": "http://https://ks-industry.co.kr/",
   "industry": "특수 목적용 기계 제조업",
@@ -16775,7 +16786,7 @@
   "region": "서울특별시"
  },
  "109070": {
-  "ceo": "허용호",
+  "ceo": "허용호, 양중곤 (각자대표)",
   "fiscal_month": "12월",
   "homepage": "http://www.joosungcorp.com",
   "industry": "통신 및 방송 장비 제조업",
@@ -22820,7 +22831,7 @@
   "industry": "광고업",
   "listed": "2018-03-28",
   "market": "K",
-  "name": "케어랩스",
+  "name": "원익에이치앤엑스",
   "products": "헬스케어 미디어플랫폼, 헬스케어 디지털마케팅, 헬스케어 솔루션",
   "region": "서울특별시"
  },
