@@ -7,9 +7,10 @@
   "with_band": 283,
   "with_rate": 0
  },
+ "crash": "Traceback (most recent call last):\n  File \"/home/runner/work/CorporateFinance_detector/CorporateFinance_detector/collector/profiles.py\", line 618, in run\n    c = dart.company(corp)\n        ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/CorporateFinance_detector/CorporateFinance_detector/collector/dart.py\", line 113, in company\n    return self._get(\"company\", corp_code=corp_code)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/CorporateFinance_detector/CorporateFinance_detector/collector/dart.py\", line 71, in _get\n    raise DartError(f\"{endpoint} 호출 실패: {_redact(last_err)}\")\ncollector.dart.DartError: company 호출 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\n",
  "crno_matched": 0,
- "dart_calls": 263,
- "listed": 2768,
+ "dart_calls": 2984,
+ "listed": 2771,
  "mezz_docs": {
   "sec": 0,
   "todo": 0,
@@ -19,22 +20,22 @@
   "with_prem": 733
  },
  "mezz_events": {
-  "cands": 8,
+  "cands": 7,
   "live_corps": 954,
-  "parsed": 0,
+  "parsed": 2,
   "pending": 0,
-  "sec": 20,
-  "todo": 0,
-  "total": 2319
+  "sec": 4,
+  "todo": 2,
+  "total": 2321
  },
  "price_hist_days": 122,
- "price_hist_fetched": 1,
+ "price_hist_fetched": 0,
  "prices": 2876,
- "profiles_done": 111,
- "profiles_fresh": 5054,
- "profiles_left": 0,
- "profiles_sec": 19,
- "px_fetched": 1,
+ "profiles_done": 619,
+ "profiles_fresh": 3910,
+ "profiles_left": 636,
+ "profiles_sec": 1586,
+ "px_fetched": 0,
  "rights_docs": {
   "discount": 909,
   "issue_px": 1216,
@@ -46,11 +47,20 @@
   "todo": 0,
   "total": 1462
  },
- "run": "2026-12-13T13:49+09:00",
+ "run": "2026-12-14T12:56+09:00",
  "short_lnb": {
-  "lnb_fetched": 1,
-  "lnb_sample": null,
-  "short_fetched": 0
+  "lnb_fetched": 2,
+  "lnb_sample": {
+   "balnStckAmt": "2841539140",
+   "balnStckCnt": "561569",
+   "basDt": "20261211",
+   "cclStckCnt": "0",
+   "mrktClsfNm": "코스피",
+   "rdptStckCnt": "0",
+   "stckItmsCd": "000020",
+   "stckItmsNm": "동화약품"
+  },
+  "short_fetched": 1
  },
  "targets": 5165
 }
