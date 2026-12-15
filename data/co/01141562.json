@@ -1,0 +1,38 @@
+{
+ "checked": "2026-12-15T19:16+09:00",
+ "corp_code": "01141562",
+ "fs_interim": {
+  "assets": 7822425173,
+  "capex": 52454738,
+  "capital": 2722747000,
+  "cash": 464186970,
+  "cur_assets": 6426311453,
+  "cur_liab": 12957184155,
+  "equity": -6237803252,
+  "fin_cost": 887355780,
+  "fs": "OFS",
+  "interest_paid": 93906887,
+  "liab": 14060228425,
+  "ni": -3004038729,
+  "ocf": -2239401551,
+  "op": -2207931438,
+  "period": "2026 3Q",
+  "revenue": 5249705008
+ },
+ "holders": {
+  "as_of": "2026-09-30",
+  "top": [
+   {
+    "name": "-",
+    "pct": 0.0,
+    "relation": "-",
+    "shares": null
+   }
+  ],
+  "total_pct": 0.0
+ },
+ "latest_name": "분기보고서 (2026.09)",
+ "latest_rcept": "20261116000029",
+ "pv": 4,
+ "treasury_shares": null
+}
