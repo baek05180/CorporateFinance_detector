@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-14T20:22+09:00",
+  "data_updated": "2026-12-15T17:15+09:00",
   "last_daily": "2026-12-14T20:22+09:00"
  },
  "records": {
@@ -141892,7 +141892,7 @@
    "corp_code": "01416642",
    "corp_name": "다보링크",
    "coupon": 0.0,
-   "dilution": 89.08,
+   "dilution": 84.51,
    "exercise_from": "2027-12-28",
    "exercise_to": "2029-11-28",
    "first_seen": "2026-12-08T17:50+09:00",
@@ -141902,20 +141902,20 @@
    "method_raw": "사모",
    "offering": "사모",
    "pay_dt": "2026-12-28",
-   "price": 314,
+   "price": 331,
    "purposes": {
     "채무상환": 15000000000
    },
-   "rcept_dt": "2026-12-10",
-   "rcept_no": "20261210000350",
-   "refix_floor": 314,
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000224",
+   "refix_floor": 331,
    "series": "5",
-   "shares": 47770700,
+   "shares": 45317220,
    "source": "DART",
    "stock_code": "340360",
    "type": "CB",
-   "updated": "2026-12-10T19:08+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000350",
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000224",
    "ytm": 0.0
   },
   "CB:01423837:10": {
@@ -322659,7 +322659,7 @@
   "RIGHTS:00130587:20260828001618": {
    "amended": true,
    "amount": 14699998808,
-   "board_dt": "2026-12-07",
+   "board_dt": "2026-12-15",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -322677,14 +322677,14 @@
    "purposes": {
     "운영": 14699998808
    },
-   "rcept_dt": "2026-12-07",
-   "rcept_no": "20261207000227",
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000315",
    "source": "DART",
    "stock_code": "027040",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-10T10:31+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000227"
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000315"
   },
   "RIGHTS:00130587:20261006000209": {
    "amended": true,
@@ -355265,7 +355265,7 @@
   "RIGHTS:01085442:20261123000187": {
    "amended": true,
    "amount": 1700000250,
-   "board_dt": "2026-12-01",
+   "board_dt": "2026-12-15",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "N",
@@ -355283,14 +355283,14 @@
    "purposes": {
     "채무상환": 1700000250
    },
-   "rcept_dt": "2026-12-01",
-   "rcept_no": "20261201000302",
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000151",
    "source": "DART",
    "stock_code": "212310",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-02T18:03+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000302"
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000151"
   },
   "RIGHTS:01085442:20261126000956": {
    "amended": true,
@@ -361859,6 +361859,35 @@
    "type": "RIGHTS",
    "updated": "2026-11-18T20:29+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000125"
+  },
+  "RIGHTS:01243161:20261215000210": {
+   "amended": false,
+   "amount": 2999992800,
+   "board_dt": "2026-12-15",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01243161",
+   "corp_name": "인산가",
+   "dilution": 13.95,
+   "first_seen": "2026-12-15T17:15+09:00",
+   "id": "RIGHTS:01243161:20261215000210",
+   "method": "제3자배정증자",
+   "new_common": 535713,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 1000,
+   "purposes": {
+    "운영": 2999992800
+   },
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000210",
+   "source": "DART",
+   "stock_code": "277410",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000210"
   },
   "RIGHTS:01245062:20240523000495": {
    "amended": false,
@@ -371458,6 +371487,35 @@
    "updated": "2026-12-02T18:03+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000359"
   },
+  "RIGHTS:01492217:20261215000237": {
+   "amended": false,
+   "amount": 2999999655,
+   "board_dt": "2026-12-15",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01492217",
+   "corp_name": "엑셀세라퓨틱스",
+   "dilution": 21.76,
+   "first_seen": "2026-12-15T17:15+09:00",
+   "id": "RIGHTS:01492217:20261215000237",
+   "method": "일반공모증자",
+   "new_common": 3764115,
+   "new_other": null,
+   "offering": "공모",
+   "par_value": 500,
+   "purposes": {
+    "운영": 2999999655
+   },
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000237",
+   "source": "DART",
+   "stock_code": "373110",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000237"
+  },
   "RIGHTS:01492651:20260417000574": {
    "amended": false,
    "amount": 36348940600,
@@ -371670,7 +371728,7 @@
   "RIGHTS:01498576:20261126000229": {
    "amended": true,
    "amount": 2999999520,
-   "board_dt": "2026-12-14",
+   "board_dt": "2026-12-15",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
@@ -371689,14 +371747,14 @@
     "기타": 899999856,
     "운영": 2099999664
    },
-   "rcept_dt": "2026-12-14",
-   "rcept_no": "20261214000270",
+   "rcept_dt": "2026-12-15",
+   "rcept_no": "20261215000360",
    "source": "DART",
    "stock_code": "389680",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-14T18:49+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000270"
+   "updated": "2026-12-15T17:15+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000360"
   },
   "RIGHTS:01498576:20261214000270": {
    "amended": true,
