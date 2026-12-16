@@ -36,7 +36,7 @@
    }
   ]
  },
- "checked": "2026-12-09T08:43+09:00",
+ "checked": "2026-12-16T15:07+09:00",
  "corp_code": "01534577",
  "fs_annual": {
   "assets": 207356255867,
@@ -112,21 +112,21 @@
   "top": [
    {
     "name": "최석주",
-    "pct": 39.83,
+    "pct": 41.59,
     "relation": " 최대주주 본인",
-    "shares": 8425207
+    "shares": 8607069
    },
    {
     "name": "구상모",
-    "pct": 5.95,
+    "pct": 6.53,
     "relation": "등기임원",
-    "shares": 1259000
+    "shares": 1352137
    }
   ],
-  "total_pct": 45.78
+  "total_pct": 48.12
  },
- "latest_name": "분기보고서 (2026.09)",
- "latest_rcept": "20261116001283",
+ "latest_name": "[기재정정]분기보고서 (2026.09)",
+ "latest_rcept": "20261210000121",
  "pv": 4,
  "treasury_shares": 802817
 }
