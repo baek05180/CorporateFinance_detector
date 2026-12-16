@@ -1,9 +1,34 @@
 {
  "bond_linked": 0,
- "offer_methods": {},
- "private_bond_kinds": {},
+ "offer_methods": {
+  "CBO기초사모": 4877,
+  "공모": 19098,
+  "사모": 5396
+ },
+ "private_bond_kinds": {
+  "MBS | 주식관련해당사항없음": 460,
+  "SLBS | 주식관련해당사항없음": 14,
+  "금융채 | ": 4,
+  "금융채 | CB": 9,
+  "금융채 | EB": 2,
+  "금융채 | 비분리형BW": 1,
+  "금융채 | 주식관련해당사항없음": 411,
+  "유동화SPC채 | CB": 1,
+  "유동화SPC채 | 주식관련해당사항없음": 1845,
+  "유사집합투자기구채 | CB": 149,
+  "유사집합투자기구채 | 주식관련해당사항없음": 16,
+  "일반회사채 | CB": 1273,
+  "일반회사채 | EB": 283,
+  "일반회사채 | 분리형BW": 6,
+  "일반회사채 | 비분리형BW": 71,
+  "일반회사채 | 이익참가": 2,
+  "일반회사채 | 주식관련해당사항없음": 5723,
+  "특수채 | 주식관련해당사항없음": 3
+ },
  "private_bond_status": {
-  "error": "채권기본정보 호출 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/GetBondIssuInfoService_V2/getBondBasiInfo_V2?serviceKey=***&resultType=json&numOfRows=1000&pageNo=1&basDt=20261214 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7c2062b03da0>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
-  "run": "2026-12-15T17:42+09:00"
+  "basDt_20261215": 29371,
+  "mezz_bal": 167,
+  "outstanding": 9335,
+  "run": "2026-12-16T14:03+09:00"
  }
 }
