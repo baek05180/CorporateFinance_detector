@@ -802,6 +802,17 @@
   "products": "유가증권 매매",
   "region": "서울특별시"
  },
+ "0012G0": {
+  "ceo": "박주흠",
+  "fiscal_month": "12월",
+  "homepage": "http://www.dabeeo.com",
+  "industry": "소프트웨어 개발 및 공급업",
+  "listed": "2026-12-18",
+  "market": "K",
+  "name": "다비오",
+  "products": "다출처 데이터 융합 기반 AI데이터 인텔리전스 플랫폼",
+  "region": "서울특별시"
+ },
  "001340": {
   "ceo": "윤해구",
   "fiscal_month": "12월",
@@ -5898,7 +5909,7 @@
  "0159C0": {
   "ceo": "박성언",
   "fiscal_month": "12월",
-  "homepage": "http://www.sundram.pe.kr/",
+  "homepage": "http://www.sundream.pe.kr",
   "industry": "전기 및 통신 공사업",
   "listed": "2026-12-14",
   "market": "N",
@@ -17864,7 +17875,7 @@
   "region": "서울특별시"
  },
  "128940": {
-  "ceo": "황상연",
+  "ceo": "최인영",
   "fiscal_month": "12월",
   "homepage": "",
   "industry": "의약품 제조업",
@@ -18480,7 +18491,7 @@
   "region": "서울특별시"
  },
  "142280": {
-  "ceo": "김연근",
+  "ceo": "김원기",
   "fiscal_month": "12월",
   "homepage": "http://www.greencrossms.com",
   "industry": "의료용품 및 기타 의약 관련제품 제조업",
