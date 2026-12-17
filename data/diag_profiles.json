@@ -8,7 +8,7 @@
   "with_rate": 0
  },
  "crno_matched": 0,
- "dart_calls": 1137,
+ "dart_calls": 278,
  "listed": 2772,
  "mezz_docs": {
   "sec": 0,
@@ -23,59 +23,26 @@
   "live_corps": 953,
   "parsed": 0,
   "pending": 0,
-  "sec": 13,
+  "sec": 12,
   "todo": 0,
   "total": 2340
  },
- "price_hist_days": 122,
- "price_hist_fetched": 1,
- "prices": 2879,
- "profiles_done": 617,
- "profiles_fresh": 4549,
+ "prices_error": "연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2?serviceKey=***&resultType=json&numOfRows=1000&pageN",
+ "profiles_done": 111,
+ "profiles_fresh": 5055,
  "profiles_left": 0,
- "profiles_sec": 85,
- "px_fetched": 1,
+ "profiles_sec": 22,
  "rights_docs": {
   "discount": 927,
   "issue_px": 1237,
   "list_dt": 1096,
   "pay_dt": 1374,
   "record_dt": 193,
-  "sec": 2,
+  "sec": 0,
   "sub_from": 267,
-  "todo": 5,
+  "todo": 0,
   "total": 1490
  },
- "rights_miss": [
-  {
-   "got": {
-    "discount": null,
-    "issue_px": 500,
-    "pay_dt": "2026-11-16",
-    "record_dt": null,
-    "sub_from": null
-   },
-   "rcept": "20261217000345",
-   "납입": "통한 재무구조 개선을 위하여 유상신주를 발행하는 경우 \n \n\n \n 9. 납입일 \n 2026.11.16 \n \n\n \n 10. 신주의 배당기산일 \n 2026.01.01 \n \n\n \n 11. 신주권교부예정일 \n - \n \n\n \n 12. 신주의 상장 예정일 \n 2026.12.23 \n \n\n \n 13. 현물출자로 인한 우회상장 해당여부 \n 아니오 \n \n\n",
-   "발행가": "\n \n\n \n\n \n \n\n \n\n \n \n \n \n \n \n\n \n\n \n 6. 신주 발행가액 \n 보통주식 (원) \n 500 \n \n\n \n 기타주식 (원) \n - \n \n\n \n 7. 기준주가 \n 보통주식 (원) \n - \n \n\n \n 기타주식 (원) \n - \n \n\n \n 7-1. 기준주가 산정방법 \n 시가가 형성되지 않은 종목의 평가액 \n \n\n \n 7-2. 기준주가에 대한 할인율 또는 할증율 (%) \n - \n \n\n \n 7-3. 할인율(할증률) 산정 근거 \n - \n \n\n \n 8. 제3자배정에 대한 정관의 근거 \n 제9조(신주인수권) 제2항 제8호 :M&A를 통한 재무구조 개선을 위하여 유상신주를 발행하는 경우 \n \n\n \n 9.",
-   "청약": "(모집또는매출의 신고)의 규정을 적용하지 아니한다. \n \n\n \n 18. 청약이 금지되는 공매도 거래 기간 \n 해당여부 \n 아니오 \n \n\n \n 시작일 \n - \n \n\n \n 종료일 \n - \n \n\n \n 19. 공정거래위원회 신고대상 여부 \n 미해당 \n \n \n \n \n * 상장회사는 독립이사, 비상장회사는 사외이사에 해당 \n\n \n\n \n \n \n\n \n\n \n 20. 기타 투자판단에 참고할 사항 \n \n \n \n 1) 당사는「채무자 회생 및 파산에 관한 법률」에 따라 2026년 9월 29일 부산회생법원으로부터 회생계획 인가를 받았으며,",
-   "할인": "가가 형성되지 않은 종목의 평가액 \n \n\n \n 7-2. 기준주가에 대한 할인율 또는 할증율 (%) \n - \n \n\n \n 7-3. 할인율(할증률) 산정 근거 \n - \n \n\n \n 8. 제3자배정에 대한 정관의 근거 \n 제9조(신주인수권) 제2항 제8호 :M&A를 통한 재무구조 개선을 위하여 유상신주를 발행하는 경우 \n \n\n \n 9. 납입일 \n 2026.11.16 \n \n\n \n 10. 신주의 배당기산일 \n 2026.01.01 \n \n\n \n 11. 신주권교부예정일 \n - \n \n\n \n 12. 신주의 상장 예정일 \n 2026.12"
-  }
- ],
- "run": "2026-12-18T03:00+09:00",
- "short_lnb": {
-  "lnb_fetched": 2,
-  "lnb_sample": {
-   "balnStckAmt": "2685303240",
-   "balnStckCnt": "528603",
-   "basDt": "20261216",
-   "cclStckCnt": "0",
-   "mrktClsfNm": "코스피",
-   "rdptStckCnt": "343",
-   "stckItmsCd": "000020",
-   "stckItmsNm": "동화약품"
-  },
-  "short_fetched": 1
- },
+ "run": "2026-12-18T07:23+09:00",
  "targets": 5166
 }
