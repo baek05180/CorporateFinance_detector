@@ -34,7 +34,7 @@
   ]
  },
  "bv": 2,
- "checked": "2026-12-12T15:05+09:00",
+ "checked": "2026-12-19T02:53+09:00",
  "corp_code": "00128315",
  "fs_annual": {
   "amort": 614079000.0,
@@ -137,10 +137,10 @@
     "shares": 400000
    }
   ],
-  "total_pct": 46.11
+  "total_pct": 45.85
  },
- "latest_name": "분기보고서 (2026.09)",
- "latest_rcept": "20261116001520",
+ "latest_name": "[기재정정]분기보고서 (2026.09)",
+ "latest_rcept": "20261215000282",
  "pv": 4,
  "treasury_shares": 2606312
 }
