@@ -8,8 +8,8 @@
   "with_rate": 0
  },
  "crno_matched": 0,
- "dart_calls": 270,
- "listed_error": "403 Client Error: Forbidden for url: https://kind.krx.co.kr/corpgeneral/corpList.do",
+ "dart_calls": 258,
+ "listed": 2772,
  "mezz_docs": {
   "sec": 0,
   "todo": 0,
@@ -19,19 +19,22 @@
   "with_prem": 739
  },
  "mezz_events": {
-  "cands": 11,
+  "cands": 8,
   "live_corps": 952,
   "parsed": 0,
   "pending": 0,
-  "sec": 33,
+  "sec": 9,
   "todo": 0,
   "total": 2344
  },
- "prices_error": "연결 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2?serviceKey=***&resultType=json&numOfRows=1000&pageN",
+ "price_hist_days": 122,
+ "price_hist_fetched": 1,
+ "prices": 2879,
  "profiles_done": 111,
  "profiles_fresh": 5055,
  "profiles_left": 0,
- "profiles_sec": 19,
+ "profiles_sec": 17,
+ "px_fetched": 1,
  "rights_docs": {
   "discount": 936,
   "issue_px": 1246,
@@ -43,6 +46,11 @@
   "todo": 0,
   "total": 1500
  },
- "run": "2026-12-20T02:14+09:00",
+ "run": "2026-12-20T06:36+09:00",
+ "short_lnb": {
+  "lnb_fetched": 1,
+  "lnb_sample": null,
+  "short_fetched": 0
+ },
  "targets": 5166
 }
