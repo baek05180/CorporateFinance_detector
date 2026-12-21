@@ -11,29 +11,29 @@
   "curve_new": 0,
   "sec": 121,
   "trade_error": "HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Cau",
-  "trades": 2425,
+  "trades": 2233,
   "trades_new": 0
  },
  "mezz_events": {
-  "cands": 18,
-  "live_corps": 952,
-  "parsed": 4,
+  "cands": 11,
+  "live_corps": 954,
+  "parsed": 7,
   "pending": 0,
-  "sec": 57,
-  "todo": 4,
-  "total": 2344
+  "sec": 12,
+  "todo": 7,
+  "total": 2351
  },
  "rates": {
-  "aa3": 732,
-  "base": 1095,
-  "bbb3": 732,
-  "cp91": 732,
+  "aa3": 730,
+  "base": 1093,
+  "bbb3": 730,
+  "cp91": 730,
   "ffr_hi": 1095,
   "ffr_lo": 1095,
-  "ktb10": 732,
-  "ktb3": 732,
-  "ktb5": 732,
-  "ust10": 746,
-  "ust2": 746
+  "ktb10": 730,
+  "ktb3": 730,
+  "ktb5": 730,
+  "ust10": 744,
+  "ust2": 744
  }
 }
