@@ -2681,7 +2681,7 @@
   "market": "Y",
   "name": "씨아이테크",
   "products": "컴퓨터 소프트웨어,하드웨어 서버,도매",
-  "region": "서울특별시"
+  "region": "경기도"
  },
  "004960": {
   "ceo": "최문규,전재식(각자 대표이사)",
@@ -5552,7 +5552,7 @@
   "market": "K",
   "name": "원익큐브",
   "products": "MMA,BAM,PC,PP,목재,실란트,디지털인쇄기",
-  "region": "경기도"
+  "region": "서울특별시"
  },
  "014280": {
   "ceo": "전장열, 전재범 (각자 대표이사)",
@@ -14101,17 +14101,6 @@
   "products": "모바일용 LP DDR SDRAM, CRAM, SRAM",
   "region": "제주특별자치도"
  },
- "080420": {
-  "ceo": "정태형, 강중근",
-  "fiscal_month": "12월",
-  "homepage": "http://www.innochips.co.kr",
-  "industry": "섬유, 의복, 신발 및 가죽제품 소매업",
-  "listed": "2005-12-06",
-  "market": "K",
-  "name": "모다이노칩",
-  "products": "ESD필터,칩바리스터",
-  "region": "경기도"
- },
  "080470": {
   "ceo": "고우종,고빅터건민(KOH VICTOR GUNMIN),이동주\n각자대표이사",
   "fiscal_month": "12월",
@@ -14669,7 +14658,7 @@
   "industry": "의약품 제조업",
   "listed": "2007-05-29",
   "market": "K",
-  "name": "동국제약",
+  "name": "DK센텔리안",
   "products": "인사돌, 복합마데카솔, 파미레이",
   "region": "서울특별시"
  },
@@ -23363,6 +23352,17 @@
   "products": "계전기(EV Relay)",
   "region": "충청북도"
  },
+ "273940": {
+  "ceo": "오성진",
+  "fiscal_month": "12월",
+  "homepage": "http://www.destinpower.com",
+  "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+  "listed": "2026-12-22",
+  "market": "K",
+  "name": "데스틴파워",
+  "products": "발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
+  "region": "전남광주통합특별시"
+ },
  "274090": {
   "ceo": "케네스민규리",
   "fiscal_month": "12월",
@@ -24332,7 +24332,7 @@
   "region": "서울특별시"
  },
  "301300": {
-  "ceo": "김경서",
+  "ceo": "정인돈",
   "fiscal_month": "12월",
   "homepage": "http://www.vaiv.kr",
   "industry": "소프트웨어 개발 및 공급업",
@@ -25982,7 +25982,7 @@
   "region": "서울특별시"
  },
  "352480": {
-  "ceo": "배수아, 차건아 (각자 대표이사)",
+  "ceo": "배수아, 허필중(각자 대표이사)",
   "fiscal_month": "12월",
   "homepage": "http://www.cnccosmetic.com",
   "industry": "기타 화학제품 제조업",
@@ -29709,6 +29709,17 @@
   "name": "위너스일렉",
   "products": "배선기구(스위치, 콘센트, 멀티탭), 전기차 충전기(급속, 완속)",
   "region": ""
+ },
+ "480200": {
+  "ceo": "박정윤",
+  "fiscal_month": "12월",
+  "homepage": "http://interxlab.com/",
+  "industry": "소프트웨어 개발 및 공급업",
+  "listed": "2026-12-21",
+  "market": "K",
+  "name": "인터엑스",
+  "products": "AX솔루션 및 AX컨설팅",
+  "region": "울산광역시"
  },
  "480370": {
   "ceo": "김유곤, 안근표 (공동 대표이사)",
