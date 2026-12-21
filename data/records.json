@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-19T01:59+09:00",
+  "data_updated": "2026-12-21T09:53+09:00",
   "last_daily": "2026-12-19T01:59+09:00"
  },
  "records": {
@@ -321137,6 +321137,35 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:11+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251201000168"
+  },
+  "RIGHTS:00118345:20261218000497": {
+   "amended": false,
+   "amount": 10130997400,
+   "board_dt": "2026-12-18",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "Y",
+   "corp_code": "00118345",
+   "corp_name": "디아이동일",
+   "dilution": 1.96,
+   "first_seen": "2026-12-21T09:53+09:00",
+   "id": "RIGHTS:00118345:20261218000497",
+   "method": "제3자배정증자",
+   "new_common": 406052,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "타법인증권": 10130997400
+   },
+   "rcept_dt": "2026-12-18",
+   "rcept_no": "20261218000497",
+   "source": "DART",
+   "stock_code": "001530",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-21T09:53+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497"
   },
   "RIGHTS:00118521:20240321001291": {
    "amended": false,
