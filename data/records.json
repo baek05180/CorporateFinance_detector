@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-22T11:59+09:00",
+  "data_updated": "2026-12-22T13:38+09:00",
   "last_daily": "2026-12-22T05:27+09:00"
  },
  "records": {
@@ -356276,33 +356276,33 @@
   },
   "RIGHTS:01085442:20261123000187": {
    "amended": true,
-   "amount": 1700000250,
-   "board_dt": "2026-12-15",
+   "amount": 1800000150,
+   "board_dt": "2026-12-22",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "N",
    "corp_code": "01085442",
    "corp_name": "오건에코텍",
-   "dilution": 17.91,
+   "dilution": 23.4,
    "first_seen": "2026-11-23T15:54+09:00",
    "id": "RIGHTS:01085442:20261123000187",
    "method": "제3자배정증자",
-   "new_common": 2615385,
+   "new_common": 2769231,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20261123000187",
    "par_value": 500,
    "purposes": {
-    "채무상환": 1700000250
+    "채무상환": 1800000150
    },
-   "rcept_dt": "2026-12-15",
-   "rcept_no": "20261215000151",
+   "rcept_dt": "2026-12-22",
+   "rcept_no": "20261222000185",
    "source": "DART",
    "stock_code": "212310",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-15T17:15+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000151"
+   "updated": "2026-12-22T13:38+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000185"
   },
   "RIGHTS:01085442:20261126000956": {
    "amended": true,
