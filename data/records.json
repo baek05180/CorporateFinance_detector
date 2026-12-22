@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-22T21:02+09:00",
+  "data_updated": "2026-12-23T02:50+09:00",
   "last_daily": "2026-12-22T05:27+09:00"
  },
  "records": {
@@ -140548,6 +140548,42 @@
    "type": "CB",
    "updated": "2026-10-25T18:20+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021000407",
+   "ytm": 2.0
+  },
+  "CB:01381984:8": {
+   "amended": false,
+   "amount": 30000000000,
+   "board_dt": "2026-12-22",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01381984",
+   "corp_name": "SKAI",
+   "coupon": 2.0,
+   "dilution": 30.44,
+   "exercise_from": "2027-12-30",
+   "exercise_to": "2056-11-30",
+   "first_seen": "2026-12-23T02:50+09:00",
+   "id": "CB:01381984:8",
+   "lead": null,
+   "maturity": "2056-12-30",
+   "method_raw": "사모",
+   "offering": "사모",
+   "pay_dt": "2026-12-30",
+   "price": 1213,
+   "purposes": {
+    "시설": 30000000000
+   },
+   "rcept_dt": "2026-12-22",
+   "rcept_no": "20261222000671",
+   "refix_floor": null,
+   "series": "8",
+   "shares": 24732069,
+   "source": "DART",
+   "stock_code": "357880",
+   "type": "CB",
+   "updated": "2026-12-23T02:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000671",
    "ytm": 2.0
   },
   "CB:01383229:1": {
@@ -371934,6 +371970,35 @@
    "type": "RIGHTS",
    "updated": "2026-12-10T19:08+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000713"
+  },
+  "RIGHTS:01429840:20261222000669": {
+   "amended": false,
+   "amount": 999998790,
+   "board_dt": "2026-12-22",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "01429840",
+   "corp_name": "아이티아이즈",
+   "dilution": 6.54,
+   "first_seen": "2026-12-23T02:50+09:00",
+   "id": "RIGHTS:01429840:20261222000669",
+   "method": "제3자배정증자",
+   "new_common": 469483,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 999998790
+   },
+   "rcept_dt": "2026-12-22",
+   "rcept_no": "20261222000669",
+   "source": "DART",
+   "stock_code": "372800",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-23T02:50+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000669"
   },
   "RIGHTS:01430475:20241002000180": {
    "amended": true,
