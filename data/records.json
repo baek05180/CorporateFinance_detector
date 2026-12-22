@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-22T05:27+09:00",
+  "data_updated": "2026-12-22T11:59+09:00",
   "last_daily": "2026-12-22T05:27+09:00"
  },
  "records": {
@@ -325108,6 +325108,36 @@
    "type": "RIGHTS",
    "updated": "2026-10-26T09:13+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260406004513"
+  },
+  "RIGHTS:00145668:20261222000001": {
+   "amended": false,
+   "amount": 2090000000,
+   "board_dt": "2026-12-22",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00145668",
+   "corp_name": "이화공영",
+   "dilution": 7.79,
+   "first_seen": "2026-12-22T11:59+09:00",
+   "id": "RIGHTS:00145668:20261222000001",
+   "method": "제3자배정증자",
+   "new_common": 2200000,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 1300000000,
+    "채무상환": 790000000
+   },
+   "rcept_dt": "2026-12-22",
+   "rcept_no": "20261222000001",
+   "source": "DART",
+   "stock_code": "001840",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-22T11:59+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001"
   },
   "RIGHTS:00146427:20231221000389": {
    "amended": false,
