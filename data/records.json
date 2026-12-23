@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-23T19:59+09:00",
+  "data_updated": "2026-12-24T02:42+09:00",
   "last_daily": "2026-12-23T03:02+09:00"
  },
  "records": {
@@ -338764,6 +338764,35 @@
    "type": "RIGHTS",
    "updated": "2026-12-12T13:14+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000528"
+  },
+  "RIGHTS:00475718:20261223000794": {
+   "amended": false,
+   "amount": 2999999490,
+   "board_dt": "2026-12-23",
+   "captured_by": "watch",
+   "confirmed": false,
+   "corp_cls": "K",
+   "corp_code": "00475718",
+   "corp_name": "이엠앤아이",
+   "dilution": 17.21,
+   "first_seen": "2026-12-24T02:42+09:00",
+   "id": "RIGHTS:00475718:20261223000794",
+   "method": "제3자배정증자",
+   "new_common": 3671970,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 2999999490
+   },
+   "rcept_dt": "2026-12-23",
+   "rcept_no": "20261223000794",
+   "source": "DART",
+   "stock_code": "083470",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-24T02:42+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794"
   },
   "RIGHTS:00475976:20260623000404": {
    "amended": false,
