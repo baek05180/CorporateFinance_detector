@@ -2618,7 +2618,7 @@
   "region": "서울특별시"
  },
  "004830": {
-  "ceo": "이봉근, 김성진 (각자대표이사)",
+  "ceo": "김성진",
   "fiscal_month": "12월",
   "homepage": "http://www.duksung21.com",
   "industry": "플라스틱제품 제조업",
@@ -5893,6 +5893,17 @@
   "market": "Y",
   "name": "태경산업",
   "products": "제강용 정련제(프락스),카바이드,중질탈산칼슘 제조,판매/고속도로휴게소 운영",
+  "region": "서울특별시"
+ },
+ "0158J0": {
+  "ceo": "고석태",
+  "fiscal_month": "12월",
+  "homepage": "http://www.genon.ai/",
+  "industry": "소프트웨어 개발 및 공급업",
+  "listed": "2026-12-24",
+  "market": "K",
+  "name": "제논",
+  "products": "AI 통합 플랫폼 GenOS, AI 컨설팅",
   "region": "서울특별시"
  },
  "0158S0": {
@@ -12724,7 +12735,7 @@
   "market": "K",
   "name": "스모트로닉",
   "products": "엔진, 조향 및 기아변속기 부품",
-  "region": "경상남도"
+  "region": "울산광역시"
  },
  "066620": {
   "ceo": "황창연,김민기(각자 대표이사)",
@@ -17078,7 +17089,7 @@
   "industry": "화학섬유 제조업",
   "listed": "2010-01-15",
   "market": "K",
-  "name": "폴라리스우노",
+  "name": "우노머티리얼즈",
   "products": "PVC가발사, 난연고열사",
   "region": "전북특별자치도"
  },
@@ -24464,7 +24475,7 @@
   "region": "경기도"
  },
  "304840": {
-  "ceo": "강성민, 전용범",
+  "ceo": "강성민(단독대표)",
   "fiscal_month": "12월",
   "homepage": "http://www.peoplebio.net/kr/index.php",
   "industry": "의료용품 및 기타 의약 관련제품 제조업",
@@ -25713,7 +25724,7 @@
   "industry": "가전제품 및 정보통신장비 소매업",
   "listed": "2025-09-09",
   "market": "K",
-  "name": "오아",
+  "name": "오아투엑스",
   "products": "계절/생활/주방/건강가전 및 헬스/건강식품",
   "region": "서울특별시"
  },
