@@ -15,25 +15,25 @@
   "trades_new": 0
  },
  "mezz_events": {
-  "cands": 11,
+  "cands": 16,
   "live_corps": 955,
-  "parsed": 3,
+  "parsed": 5,
   "pending": 0,
-  "sec": 5,
-  "todo": 4,
-  "total": 2355
+  "sec": 4,
+  "todo": 5,
+  "total": 2360
  },
  "rates": {
-  "aa3": 731,
+  "aa3": 732,
   "base": 1093,
-  "bbb3": 731,
-  "cp91": 731,
+  "bbb3": 732,
+  "cp91": 732,
   "ffr_hi": 1095,
   "ffr_lo": 1095,
-  "ktb10": 731,
-  "ktb3": 731,
-  "ktb5": 731,
-  "ust10": 745,
-  "ust2": 745
+  "ktb10": 732,
+  "ktb3": 732,
+  "ktb5": 732,
+  "ust10": 746,
+  "ust2": 746
  }
 }
