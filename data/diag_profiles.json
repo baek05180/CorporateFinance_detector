@@ -7,9 +7,10 @@
   "with_band": 283,
   "with_rate": 0
  },
+ "budget_exhausted": true,
  "crno_matched": 0,
- "dart_calls": 259,
- "listed_error": "403 Client Error: Forbidden for url: https://kind.krx.co.kr/corpgeneral/corpList.do",
+ "dart_calls": 4000,
+ "listed": 2775,
  "mezz_docs": {
   "sec": 0,
   "todo": 0,
@@ -19,7 +20,7 @@
   "with_prem": 753
  },
  "mezz_events": {
-  "cands": 17,
+  "cands": 13,
   "live_corps": 955,
   "parsed": 0,
   "pending": 0,
@@ -28,13 +29,13 @@
   "total": 2368
  },
  "price_hist_days": 122,
- "price_hist_fetched": 1,
+ "price_hist_fetched": 2,
  "prices": 2882,
- "profiles_done": 111,
- "profiles_fresh": 5057,
- "profiles_left": 0,
- "profiles_sec": 16,
- "px_fetched": 1,
+ "profiles_done": 1934,
+ "profiles_fresh": 2797,
+ "profiles_left": 436,
+ "profiles_sec": 292,
+ "px_fetched": 2,
  "rights_docs": {
   "discount": 957,
   "issue_px": 1275,
@@ -46,11 +47,11 @@
   "todo": 0,
   "total": 1535
  },
- "run": "2026-12-25T09:35+09:00",
+ "run": "2026-12-26T03:55+09:00",
  "short_lnb": {
   "lnb_fetched": 1,
   "lnb_sample": null,
   "short_error": "KRX 로그인 실패: {\"previousMemberYn\":false,\"MDC_MBR_TP_CD\":\"\",\"MBR_NO\":\"\",\"_error_code\":\"CD005\",\"_error_message\":\"아이디 미존재\"}"
  },
- "targets": 5168
+ "targets": 5167
 }
