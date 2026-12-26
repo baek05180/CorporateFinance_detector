@@ -7,9 +7,8 @@
   "with_band": 283,
   "with_rate": 0
  },
- "budget_exhausted": true,
  "crno_matched": 0,
- "dart_calls": 4000,
+ "dart_calls": 1155,
  "listed": 2775,
  "mezz_docs": {
   "sec": 0,
@@ -24,17 +23,17 @@
   "live_corps": 955,
   "parsed": 0,
   "pending": 0,
-  "sec": 9,
+  "sec": 7,
   "todo": 0,
   "total": 2368
  },
  "price_hist_days": 122,
  "price_hist_fetched": 2,
  "prices": 2882,
- "profiles_done": 1934,
- "profiles_fresh": 2797,
- "profiles_left": 436,
- "profiles_sec": 292,
+ "profiles_done": 546,
+ "profiles_fresh": 4621,
+ "profiles_left": 0,
+ "profiles_sec": 85,
  "px_fetched": 2,
  "rights_docs": {
   "discount": 957,
@@ -47,7 +46,7 @@
   "todo": 0,
   "total": 1535
  },
- "run": "2026-12-26T03:55+09:00",
+ "run": "2026-12-26T09:26+09:00",
  "short_lnb": {
   "lnb_fetched": 1,
   "lnb_sample": null,
