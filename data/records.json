@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-29T13:07+09:00",
+  "data_updated": "2026-12-29T14:06+09:00",
   "last_daily": "2026-12-29T06:35+09:00"
  },
  "records": {
@@ -142673,16 +142673,16 @@
    "purposes": {
     "채무상환": 13000000000
    },
-   "rcept_dt": "2026-12-23",
-   "rcept_no": "20261223000455",
+   "rcept_dt": "2026-12-29",
+   "rcept_no": "20261229000250",
    "refix_floor": 331,
    "series": "5",
    "shares": 39274924,
    "source": "DART",
    "stock_code": "340360",
    "type": "CB",
-   "updated": "2026-12-23T19:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000455",
+   "updated": "2026-12-29T14:06+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000250",
    "ytm": 0.0
   },
   "CB:01423837:10": {
