@@ -5753,7 +5753,7 @@
   "region": "서울특별시"
  },
  "015020": {
-  "ceo": "김승제,김동현(각자대표)",
+  "ceo": "김동현",
   "fiscal_month": "12월",
   "homepage": "http://www.e-starco.co.kr",
   "industry": "부동산 임대 및 공급업",
@@ -7643,6 +7643,17 @@
   "name": "코리아나",
   "products": "화장품",
   "region": "충청남도"
+ },
+ "0271H0": {
+  "ceo": "안용진, 문지현",
+  "fiscal_month": "12월",
+  "homepage": "http://www.kalsun.co.kr/kor/main/",
+  "industry": "전구 및 조명장치 제조업",
+  "listed": "2026-12-29",
+  "market": "N",
+  "name": "칼선",
+  "products": "항공등화 특수조명, BIPV",
+  "region": "전남광주통합특별시"
  },
  "027360": {
   "ceo": "김지원",
@@ -10967,7 +10978,7 @@
   "region": "경기도"
  },
  "051600": {
-  "ceo": "김홍연",
+  "ceo": "허상국",
   "fiscal_month": "12월",
   "homepage": "http://www.kps.co.kr",
   "industry": "전기 및 통신 공사업",
@@ -12573,7 +12584,7 @@
   "region": "서울특별시"
  },
  "065570": {
-  "ceo": "김중철",
+  "ceo": "김정연",
   "fiscal_month": "12월",
   "homepage": "http://www.samyungenc.com",
   "industry": "통신 및 방송 장비 제조업",
@@ -12595,7 +12606,7 @@
   "region": "서울특별시"
  },
  "065660": {
-  "ceo": "이성구, 김미형(각자대표)",
+  "ceo": "김미형",
   "fiscal_month": "12월",
   "homepage": "http://www.anterogen.com",
   "industry": "기타 전문 도매업",
@@ -14174,7 +14185,7 @@
   "industry": "의약품 제조업",
   "listed": "2018-07-26",
   "market": "K",
-  "name": "한국유니온제약",
+  "name": "부광유니파마",
   "products": "항생제, 순환기계, 근골격계, 소화기계류 완제의약품",
   "region": "강원특별자치도"
  },
@@ -18183,7 +18194,7 @@
   "region": "전북특별자치도"
  },
  "136490": {
-  "ceo": "이범권",
+  "ceo": "홍진표",
   "fiscal_month": "12월",
   "homepage": "",
   "industry": "동물용 사료 및 조제식품 제조업",
@@ -18370,7 +18381,7 @@
   "region": "서울특별시"
  },
  "139990": {
-  "ceo": "이현식",
+  "ceo": "정수환",
   "fiscal_month": "12월",
   "homepage": "http://www.ajusteel.com",
   "industry": "1차 철강 제조업",
@@ -19778,7 +19789,7 @@
   "region": "서울특별시"
  },
  "191410": {
-  "ceo": "김용수(단독대표)",
+  "ceo": "김용수, 정중근(각자대표)",
   "fiscal_month": "12월",
   "homepage": "http://www.61cns.co.kr",
   "industry": "전자부품 제조업",
@@ -28985,7 +28996,7 @@
   "region": "대전광역시"
  },
  "460850": {
-  "ceo": "박상훈",
+  "ceo": "이현식",
   "fiscal_month": "12월",
   "homepage": "http://www.dongkukcm.com",
   "industry": "1차 철강 제조업",
@@ -28996,7 +29007,7 @@
   "region": "서울특별시"
  },
  "460860": {
-  "ceo": "최삼영",
+  "ceo": "이치광",
   "fiscal_month": "12월",
   "homepage": "http://www.dongkuksteel.com",
   "industry": "1차 철강 제조업",
