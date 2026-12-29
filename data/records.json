@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-29T06:35+09:00",
+  "data_updated": "2026-12-29T13:07+09:00",
   "last_daily": "2026-12-29T06:35+09:00"
  },
  "records": {
@@ -359477,7 +359477,7 @@
   "RIGHTS:01141562:20261215000471": {
    "amended": true,
    "amount": 999999000,
-   "board_dt": "2026-12-23",
+   "board_dt": "2026-12-29",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "E",
@@ -359495,14 +359495,14 @@
    "purposes": {
     "운영": 999999000
    },
-   "rcept_dt": "2026-12-23",
-   "rcept_no": "20261223000610",
+   "rcept_dt": "2026-12-29",
+   "rcept_no": "20261229000098",
    "source": "DART",
    "stock_code": null,
    "stock_kind": "종류주",
    "type": "RIGHTS",
-   "updated": "2026-12-23T19:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000610"
+   "updated": "2026-12-29T13:07+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000098"
   },
   "RIGHTS:01141562:20261223000610": {
    "amended": true,
