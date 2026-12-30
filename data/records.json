@@ -1,6 +1,6 @@
 {
  "meta": {
-  "data_updated": "2026-12-30T20:26+09:00",
+  "data_updated": "2026-12-31T03:14+09:00",
   "last_daily": "2026-12-30T03:55+09:00"
  },
  "records": {
@@ -140884,7 +140884,7 @@
    "ytm": 2.0
   },
   "CB:01381984:8": {
-   "amended": false,
+   "amended": true,
    "amount": 30000000000,
    "board_dt": "2026-12-22",
    "captured_by": "watch",
@@ -140907,16 +140907,16 @@
    "purposes": {
     "시설": 30000000000
    },
-   "rcept_dt": "2026-12-22",
-   "rcept_no": "20261222000671",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230001055",
    "refix_floor": null,
    "series": "8",
    "shares": 24732069,
    "source": "DART",
    "stock_code": "357880",
    "type": "CB",
-   "updated": "2026-12-23T02:50+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000671",
+   "updated": "2026-12-31T03:14+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001055",
    "ytm": 2.0
   },
   "CB:01383229:1": {
