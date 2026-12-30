@@ -4805,5 +4805,22 @@
    }
   },
   "v": 6
+ },
+ "20261230000868": {
+  "demand_dt": "2027-01-05",
+  "rating": "AAA",
+  "series": {
+   "34-1": {
+    "band": "개별민평 -30~+30bp",
+    "rate": null,
+    "spread": null
+   },
+   "34-2": {
+    "band": "개별민평 -30~+30bp",
+    "rate": null,
+    "spread": null
+   }
+  },
+  "v": 6
  }
 }
