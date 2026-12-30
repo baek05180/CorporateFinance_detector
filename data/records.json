@@ -1,7 +1,7 @@
 {
  "meta": {
-  "data_updated": "2026-12-31T03:14+09:00",
-  "last_daily": "2026-12-30T03:55+09:00"
+  "data_updated": "2026-12-31T03:38+09:00",
+  "last_daily": "2026-12-31T03:38+09:00"
  },
  "records": {
   "BOND:00100814:63-1": {
@@ -33445,12 +33445,18 @@
    "amended": false,
    "amount": 70000000000,
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00635134",
    "corp_name": "CJ제일제당",
    "coupon": null,
    "coupon_raw": "-",
+   "filings": [
+    [
+     "20261230000868",
+     "증권신고서(채무증권)"
+    ]
+   ],
    "first_seen": "2026-12-30T20:26+09:00",
    "guarantor": null,
    "id": "BOND:00635134:34-1",
@@ -33459,6 +33465,7 @@
    "method_raw": "공모",
    "name": "무보증사채",
    "offering": "공모",
+   "original_rcept": "20261230000868",
    "pay_dt": "2027-01-12",
    "rating": "-",
    "rcept_dt": "2026-12-30",
@@ -33483,12 +33490,18 @@
    "amended": false,
    "amount": 180000000000,
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00635134",
    "corp_name": "CJ제일제당",
    "coupon": null,
    "coupon_raw": "-",
+   "filings": [
+    [
+     "20261230000868",
+     "증권신고서(채무증권)"
+    ]
+   ],
    "first_seen": "2026-12-30T20:26+09:00",
    "guarantor": null,
    "id": "BOND:00635134:34-2",
@@ -33497,6 +33510,7 @@
    "method_raw": "공모",
    "name": "무보증사채",
    "offering": "공모",
+   "original_rcept": "20261230000868",
    "pay_dt": "2027-01-12",
    "rating": "-",
    "rcept_dt": "2026-12-30",
@@ -201578,6 +201592,36 @@
    "url": null,
    "usage": ""
   },
+  "PBOND:KR6089861GC2": {
+   "amount": 90000000000,
+   "captured_by": "daily",
+   "confirmed": true,
+   "corp_name": "롯데렌탈",
+   "coupon": 4.621,
+   "crno": "1101113326588",
+   "first_seen": "2026-12-31T03:30+09:00",
+   "guarantee": "무보증",
+   "id": "PBOND:KR6089861GC2",
+   "industry": "운송장비 임대업",
+   "isin": "KR6089861GC2",
+   "issue_dt": "2026-12-29",
+   "kind": "일반회사채",
+   "lead": null,
+   "maturity": "2029-12-28",
+   "name": "롯데렌탈 66(사모)",
+   "offering": "사모",
+   "option": "옵션해당사항없음",
+   "pcbo": false,
+   "rank": "선순위",
+   "rate_type": "고정-이표",
+   "rcept_dt": "2026-12-29",
+   "source": "공공데이터포털",
+   "type": "BOND",
+   "underwriter": null,
+   "updated": "2026-12-31T03:30+09:00",
+   "url": null,
+   "usage": ""
+  },
   "PBOND:KR6090751F42": {
    "amount": 2400000000,
    "captured_by": "daily",
@@ -322316,33 +322360,33 @@
   },
   "RIGHTS:00122825:20261127001636": {
    "amended": true,
-   "amount": 4000000000,
-   "board_dt": "2026-12-22",
+   "amount": 2400000000,
+   "board_dt": "2026-12-30",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00122825",
    "corp_name": "프리티",
-   "dilution": 27.05,
+   "dilution": 13.57,
    "first_seen": "2026-11-28T04:59+09:00",
    "id": "RIGHTS:00122825:20261127001636",
    "method": "제3자배정증자",
-   "new_common": 1600000,
+   "new_common": 960000,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20261127001636",
    "par_value": 2500,
    "purposes": {
-    "기타": 4000000000
+    "운영": 2400000000
    },
-   "rcept_dt": "2026-12-22",
-   "rcept_no": "20261222000465",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230000874",
    "source": "DART",
    "stock_code": "006490",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-23T02:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465"
+   "updated": "2026-12-31T03:28+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000874"
   },
   "RIGHTS:00122825:20261127001690": {
    "amended": true,
@@ -324836,7 +324880,7 @@
    "amount": 1000000000,
    "board_dt": "2026-12-30",
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00139764",
    "corp_name": "에넥스",
@@ -324865,7 +324909,7 @@
    "amount": 1000000000,
    "board_dt": "2026-12-30",
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "Y",
    "corp_code": "00139764",
    "corp_name": "에넥스",
@@ -331611,7 +331655,7 @@
    "amount": 2999999970,
    "board_dt": "2026-12-30",
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "K",
    "corp_code": "00293886",
    "corp_name": "위닉스",
@@ -336338,7 +336382,7 @@
   "RIGHTS:00391197:20261111000328": {
    "amended": true,
    "amount": 10999998855,
-   "board_dt": "2026-12-09",
+   "board_dt": "2026-12-29",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -336357,14 +336401,14 @@
     "기타": 4999998855,
     "운영": 6000000000
    },
-   "rcept_dt": "2026-12-09",
-   "rcept_no": "20261209000466",
+   "rcept_dt": "2026-12-29",
+   "rcept_no": "20261229000635",
    "source": "DART",
    "stock_code": "065650",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-12T13:14+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000466"
+   "updated": "2026-12-31T03:29+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000635"
   },
   "RIGHTS:00391197:20261126000602": {
    "amended": true,
@@ -339143,7 +339187,7 @@
   "RIGHTS:00475718:20261029000348": {
    "amended": true,
    "amount": 2999999458,
-   "board_dt": "2026-12-28",
+   "board_dt": "2026-12-30",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -339161,14 +339205,14 @@
    "purposes": {
     "운영": 2999999458
    },
-   "rcept_dt": "2026-12-28",
-   "rcept_no": "20261228000522",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230000982",
    "source": "DART",
    "stock_code": "083470",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-30T03:52+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000522"
+   "updated": "2026-12-31T03:29+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000982"
   },
   "RIGHTS:00475718:20261210000528": {
    "amended": true,
@@ -340394,6 +340438,35 @@
    "stock_kind": "보통주",
    "type": "RIGHTS",
    "updated": "2026-12-30T03:52+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000561"
+  },
+  "RIGHTS:00528791:20261224000561": {
+   "amended": true,
+   "amount": 15500000000,
+   "board_dt": "2026-12-24",
+   "captured_by": "daily",
+   "confirmed": true,
+   "corp_cls": "K",
+   "corp_code": "00528791",
+   "corp_name": "제일엠앤에스",
+   "dilution": 397.75,
+   "first_seen": "2026-12-31T03:29+09:00",
+   "id": "RIGHTS:00528791:20261224000561",
+   "method": "제3자배정증자",
+   "new_common": 31000000,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "기타": 15500000000
+   },
+   "rcept_dt": "2026-12-24",
+   "rcept_no": "20261224000561",
+   "source": "DART",
+   "stock_code": "412540",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2026-12-31T03:29+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000561"
   },
   "RIGHTS:00530413:20260929000203": {
@@ -351022,34 +351095,34 @@
   },
   "RIGHTS:00963000:20261127002032": {
    "amended": true,
-   "amount": 5499974095,
-   "board_dt": "2026-11-30",
+   "amount": 3000330760,
+   "board_dt": "2026-12-24",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "N",
    "corp_code": "00963000",
    "corp_name": "썬테크",
-   "dilution": 23.06,
+   "dilution": 10.05,
    "first_seen": "2026-12-05T04:44+09:00",
    "id": "RIGHTS:00963000:20261127002032",
    "method": "제3자배정증자",
    "new_common": null,
-   "new_other": 414623,
+   "new_other": 226184,
    "offering": "사모·주주배정",
    "original_rcept": "20261127002032",
    "par_value": 500,
    "purposes": {
-    "운영": 2499876995,
-    "타법인증권": 3000097100
+    "운영": 944,
+    "타법인증권": 3000329816
    },
-   "rcept_dt": "2026-11-30",
-   "rcept_no": "20261130001797",
+   "rcept_dt": "2026-12-24",
+   "rcept_no": "20261224000286",
    "source": "DART",
    "stock_code": "217320",
    "stock_kind": "종류주",
    "type": "RIGHTS",
-   "updated": "2026-12-05T04:44+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001797"
+   "updated": "2026-12-31T03:29+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000286"
   },
   "RIGHTS:00963000:20261130001797": {
    "amended": true,
@@ -359735,6 +359808,35 @@
    "stock_kind": "종류주",
    "type": "RIGHTS",
    "updated": "2026-12-30T03:52+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000098"
+  },
+  "RIGHTS:01141562:20261229000098": {
+   "amended": true,
+   "amount": 999999000,
+   "board_dt": "2026-12-29",
+   "captured_by": "daily",
+   "confirmed": true,
+   "corp_cls": "E",
+   "corp_code": "01141562",
+   "corp_name": "제이디솔루션",
+   "dilution": 1.54,
+   "first_seen": "2026-12-31T03:29+09:00",
+   "id": "RIGHTS:01141562:20261229000098",
+   "method": "제3자배정증자",
+   "new_common": null,
+   "new_other": 90909,
+   "offering": "사모·주주배정",
+   "par_value": 500,
+   "purposes": {
+    "운영": 999999000
+   },
+   "rcept_dt": "2026-12-29",
+   "rcept_no": "20261229000098",
+   "source": "DART",
+   "stock_code": null,
+   "stock_kind": "종류주",
+   "type": "RIGHTS",
+   "updated": "2026-12-31T03:29+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000098"
   },
   "RIGHTS:01141599:20260622000241": {
@@ -371638,33 +371740,34 @@
   },
   "RIGHTS:01397903:20261110000233": {
    "amended": true,
-   "amount": 2000000000,
-   "board_dt": "2026-12-22",
+   "amount": 6000000000,
+   "board_dt": "2026-12-30",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "01397903",
    "corp_name": "엔젠바이오",
-   "dilution": 12.43,
+   "dilution": 37.3,
    "first_seen": "2026-11-10T15:31+09:00",
    "id": "RIGHTS:01397903:20261110000233",
    "method": "제3자배정증자",
-   "new_common": 2000000,
+   "new_common": 6000000,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20261110000233",
    "par_value": 1000,
    "purposes": {
-    "운영": 2000000000
+    "운영": 4000000000,
+    "채무상환": 2000000000
    },
-   "rcept_dt": "2026-12-22",
-   "rcept_no": "20261222000664",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230000881",
    "source": "DART",
    "stock_code": "354200",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-23T02:59+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000664"
+   "updated": "2026-12-31T03:29+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000881"
   },
   "RIGHTS:01397903:20261110000237": {
    "amended": true,

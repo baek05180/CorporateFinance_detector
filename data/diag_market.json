@@ -9,31 +9,31 @@
   "curve_days": 236,
   "curve_error": "no element found: line 1, column 0",
   "curve_new": 0,
-  "sec": 39,
+  "sec": 23,
   "trade_error": "no element found: line 1, column 0",
   "trades": 1762,
   "trades_new": 0
  },
  "mezz_events": {
-  "cands": 18,
-  "live_corps": 954,
-  "parsed": 1,
+  "cands": 24,
+  "live_corps": 953,
+  "parsed": 6,
   "pending": 0,
-  "sec": 3,
-  "todo": 2,
-  "total": 2386
+  "sec": 19,
+  "todo": 6,
+  "total": 2392
  },
  "rates": {
-  "aa3": 731,
+  "aa3": 732,
   "base": 1093,
-  "bbb3": 731,
-  "cp91": 731,
+  "bbb3": 732,
+  "cp91": 732,
   "ffr_hi": 1095,
   "ffr_lo": 1095,
-  "ktb10": 731,
-  "ktb3": 731,
-  "ktb5": 731,
-  "ust10": 745,
-  "ust2": 745
+  "ktb10": 732,
+  "ktb3": 732,
+  "ktb5": 732,
+  "ust10": 746,
+  "ust2": 746
  }
 }
