@@ -1,7 +1,7 @@
 {
  "meta": {
-  "data_updated": "2026-12-31T21:07+09:00",
-  "last_daily": "2026-12-31T03:38+09:00"
+  "data_updated": "2027-01-01T03:59+09:00",
+  "last_daily": "2027-01-01T03:59+09:00"
  },
  "records": {
   "BOND:00100814:63-1": {
@@ -33479,7 +33479,7 @@
    "underwriters": [
     "한화투자증권"
    ],
-   "updated": "2026-12-30T20:26+09:00",
+   "updated": "2027-01-01T03:49+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000868",
    "uses": {
     "발행제비용": 208120000,
@@ -33527,7 +33527,7 @@
     "우리투자증권",
     "하나증권"
    ],
-   "updated": "2026-12-30T20:26+09:00",
+   "updated": "2027-01-01T03:49+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000868",
    "uses": {
     "발행제비용": 560611600,
@@ -180477,7 +180477,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "화승코퍼레이션",
-   "coupon": 4.92,
+   "coupon": 5.11,
    "crno": "1845110001252",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -180498,7 +180498,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -184077,7 +184077,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "일지테크",
-   "coupon": 4.62,
+   "coupon": 4.81,
    "crno": "1701110029802",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -184098,7 +184098,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -194397,7 +194397,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "대주중공업",
-   "coupon": 4.52,
+   "coupon": 4.71,
    "crno": "1201110046161",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -194418,7 +194418,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -207657,7 +207657,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "케이씨",
-   "coupon": 4.52,
+   "coupon": 4.71,
    "crno": "2054110006068",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -207678,7 +207678,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -210027,7 +210027,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "삼기",
-   "coupon": 5.12,
+   "coupon": 5.31,
    "crno": "1101114249458",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -210048,7 +210048,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -252387,7 +252387,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "케이엘엔지",
-   "coupon": 4.52,
+   "coupon": 4.71,
    "crno": "1101116364212",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -252408,7 +252408,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-11-19T20:30+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -262737,7 +262737,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "신세계프라퍼티",
-   "coupon": 4.52,
+   "coupon": 4.71,
    "crno": "1101115284198",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -262758,7 +262758,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -305722,6 +305722,36 @@
    "url": null,
    "usage": ""
   },
+  "PBOND:KR6482651GC0": {
+   "amount": 10000000000,
+   "captured_by": "daily",
+   "confirmed": true,
+   "corp_name": "현대오일터미널",
+   "coupon": 5.6,
+   "crno": "2301110188027",
+   "first_seen": "2027-01-01T03:50+09:00",
+   "guarantee": "무보증",
+   "id": "PBOND:KR6482651GC0",
+   "industry": "보관 및 창고업",
+   "isin": "KR6482651GC0",
+   "issue_dt": "2026-12-30",
+   "kind": "일반회사채",
+   "lead": null,
+   "maturity": "2029-12-30",
+   "name": "현대오일터미널2(사모)",
+   "offering": "사모",
+   "option": "옵션해당사항없음",
+   "pcbo": false,
+   "rank": "선순위",
+   "rate_type": "고정-이표",
+   "rcept_dt": "2026-12-30",
+   "source": "공공데이터포털",
+   "type": "BOND",
+   "underwriter": null,
+   "updated": "2027-01-01T03:50+09:00",
+   "url": null,
+   "usage": ""
+  },
   "PBOND:KR6482652E59": {
    "amount": 20000000000,
    "captured_by": "daily",
@@ -309957,7 +309987,7 @@
    "captured_by": "daily",
    "confirmed": true,
    "corp_name": "이테크시스템",
-   "coupon": 4.92,
+   "coupon": 5.11,
    "crno": "1101114216704",
    "first_seen": "2026-10-26T09:33+09:00",
    "guarantee": "무보증",
@@ -309978,7 +310008,7 @@
    "source": "공공데이터포털",
    "type": "BOND",
    "underwriter": null,
-   "updated": "2026-10-26T09:33+09:00",
+   "updated": "2027-01-01T03:50+09:00",
    "url": null,
    "usage": ""
   },
@@ -322360,6 +322390,36 @@
   },
   "RIGHTS:00122825:20261127001636": {
    "amended": true,
+   "amount": 4000000000,
+   "board_dt": "2026-12-31",
+   "captured_by": "daily",
+   "confirmed": true,
+   "corp_cls": "Y",
+   "corp_code": "00122825",
+   "corp_name": "프리티",
+   "dilution": 19.91,
+   "first_seen": "2026-11-28T04:59+09:00",
+   "id": "RIGHTS:00122825:20261127001636",
+   "method": "제3자배정증자",
+   "new_common": 1600000,
+   "new_other": null,
+   "offering": "사모·주주배정",
+   "original_rcept": "20261127001636",
+   "par_value": 2500,
+   "purposes": {
+    "기타": 4000000000
+   },
+   "rcept_dt": "2026-12-31",
+   "rcept_no": "20261231000371",
+   "source": "DART",
+   "stock_code": "006490",
+   "stock_kind": "보통주",
+   "type": "RIGHTS",
+   "updated": "2027-01-01T03:49+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000371"
+  },
+  "RIGHTS:00122825:20261127001690": {
+   "amended": true,
    "amount": 2400000000,
    "board_dt": "2026-12-30",
    "captured_by": "daily",
@@ -322369,12 +322429,12 @@
    "corp_name": "프리티",
    "dilution": 13.57,
    "first_seen": "2026-11-28T04:59+09:00",
-   "id": "RIGHTS:00122825:20261127001636",
+   "id": "RIGHTS:00122825:20261127001690",
    "method": "제3자배정증자",
    "new_common": 960000,
    "new_other": null,
    "offering": "사모·주주배정",
-   "original_rcept": "20261127001636",
+   "original_rcept": "20261127001690",
    "par_value": 2500,
    "purposes": {
     "운영": 2400000000
@@ -322385,38 +322445,8 @@
    "stock_code": "006490",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-31T03:28+09:00",
+   "updated": "2027-01-01T03:49+09:00",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000874"
-  },
-  "RIGHTS:00122825:20261127001690": {
-   "amended": true,
-   "amount": 4000000000,
-   "board_dt": "2026-12-22",
-   "captured_by": "daily",
-   "confirmed": true,
-   "corp_cls": "Y",
-   "corp_code": "00122825",
-   "corp_name": "프리티",
-   "dilution": 27.05,
-   "first_seen": "2026-11-28T04:59+09:00",
-   "id": "RIGHTS:00122825:20261127001690",
-   "method": "제3자배정증자",
-   "new_common": 1600000,
-   "new_other": null,
-   "offering": "사모·주주배정",
-   "original_rcept": "20261127001690",
-   "par_value": 2500,
-   "purposes": {
-    "기타": 4000000000
-   },
-   "rcept_dt": "2026-12-22",
-   "rcept_no": "20261222000465",
-   "source": "DART",
-   "stock_code": "006490",
-   "stock_kind": "보통주",
-   "type": "RIGHTS",
-   "updated": "2026-12-24T02:55+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000465"
   },
   "RIGHTS:00122825:20261209000074": {
    "amended": true,
@@ -336413,7 +336443,7 @@
   "RIGHTS:00391197:20261126000602": {
    "amended": true,
    "amount": 10999998855,
-   "board_dt": "2026-12-09",
+   "board_dt": "2026-12-29",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
@@ -336432,14 +336462,14 @@
     "기타": 4999998855,
     "운영": 6000000000
    },
-   "rcept_dt": "2026-12-09",
-   "rcept_no": "20261209000466",
+   "rcept_dt": "2026-12-29",
+   "rcept_no": "20261229000635",
    "source": "DART",
    "stock_code": "065650",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-14T20:17+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000466"
+   "updated": "2027-01-01T03:49+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000635"
   },
   "RIGHTS:00391197:20261209000466": {
    "amended": true,
@@ -339246,7 +339276,7 @@
   "RIGHTS:00475718:20261223000794": {
    "amended": true,
    "amount": 2999999458,
-   "board_dt": "2026-12-28",
+   "board_dt": "2026-12-30",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
@@ -339264,14 +339294,14 @@
    "purposes": {
     "운영": 2999999458
    },
-   "rcept_dt": "2026-12-28",
-   "rcept_no": "20261228000522",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230000982",
    "source": "DART",
    "stock_code": "083470",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-28T21:25+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000522"
+   "updated": "2027-01-01T03:49+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000982"
   },
   "RIGHTS:00475976:20260623000404": {
    "amended": false,
@@ -371771,33 +371801,34 @@
   },
   "RIGHTS:01397903:20261110000237": {
    "amended": true,
-   "amount": 2000000000,
-   "board_dt": "2026-12-22",
+   "amount": 6000000000,
+   "board_dt": "2026-12-30",
    "captured_by": "watch",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "01397903",
    "corp_name": "엔젠바이오",
-   "dilution": 12.43,
+   "dilution": 37.3,
    "first_seen": "2026-11-10T15:31+09:00",
    "id": "RIGHTS:01397903:20261110000237",
    "method": "제3자배정증자",
-   "new_common": 2000000,
+   "new_common": 6000000,
    "new_other": null,
    "offering": "사모·주주배정",
    "original_rcept": "20261110000237",
    "par_value": 1000,
    "purposes": {
-    "운영": 2000000000
+    "운영": 4000000000,
+    "채무상환": 2000000000
    },
-   "rcept_dt": "2026-12-22",
-   "rcept_no": "20261222000664",
+   "rcept_dt": "2026-12-30",
+   "rcept_no": "20261230000881",
    "source": "DART",
    "stock_code": "354200",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-24T02:55+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000664"
+   "updated": "2027-01-01T03:49+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000881"
   },
   "RIGHTS:01397903:20261123000390": {
    "amended": true,
@@ -374253,33 +374284,33 @@
   },
   "RIGHTS:01492217:20261201000359": {
    "amended": true,
-   "amount": 2400006100,
-   "board_dt": "2026-12-24",
+   "amount": 936475000,
+   "board_dt": "2026-12-31",
    "captured_by": "daily",
    "confirmed": true,
    "corp_cls": "K",
    "corp_code": "01492217",
    "corp_name": "엑셀세라퓨틱스",
-   "dilution": 17.41,
+   "dilution": 6.79,
    "first_seen": "2026-12-02T18:03+09:00",
    "id": "RIGHTS:01492217:20261201000359",
    "method": "일반공모증자",
-   "new_common": 3011300,
+   "new_common": 1175000,
    "new_other": null,
    "offering": "공모",
    "original_rcept": "20261201000359",
    "par_value": 500,
    "purposes": {
-    "운영": 2400006100
+    "운영": 936475000
    },
-   "rcept_dt": "2026-12-24",
-   "rcept_no": "20261224000480",
+   "rcept_dt": "2026-12-31",
+   "rcept_no": "20261231000599",
    "source": "DART",
    "stock_code": "373110",
    "stock_kind": "보통주",
    "type": "RIGHTS",
-   "updated": "2026-12-25T02:47+09:00",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000480"
+   "updated": "2027-01-01T03:49+09:00",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000599"
   },
   "RIGHTS:01492217:20261215000237": {
    "amended": true,
@@ -376620,7 +376651,7 @@
    "amount": 2467945000,
    "board_dt": "2026-12-31",
    "captured_by": "watch",
-   "confirmed": false,
+   "confirmed": true,
    "corp_cls": "E",
    "corp_code": "01536955",
    "corp_name": "그래핀스퀘어",
