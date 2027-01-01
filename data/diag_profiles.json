@@ -8,7 +8,7 @@
   "with_rate": 0
  },
  "crno_matched": 0,
- "dart_calls": 260,
+ "dart_calls": 3521,
  "listed": 2776,
  "mezz_docs": {
   "sec": 0,
@@ -19,22 +19,22 @@
   "with_prem": 754
  },
  "mezz_events": {
-  "cands": 12,
+  "cands": 10,
   "live_corps": 953,
   "parsed": 0,
   "pending": 0,
-  "sec": 18,
+  "sec": 14,
   "todo": 0,
   "total": 2396
  },
  "price_hist_days": 120,
- "price_hist_fetched": 2,
+ "price_hist_fetched": 3,
  "prices": 2884,
- "profiles_done": 110,
- "profiles_fresh": 5061,
+ "profiles_done": 2369,
+ "profiles_fresh": 2801,
  "profiles_left": 0,
- "profiles_sec": 19,
- "px_fetched": 2,
+ "profiles_sec": 284,
+ "px_fetched": 3,
  "rights_docs": {
   "discount": 965,
   "issue_px": 1288,
@@ -46,11 +46,11 @@
   "todo": 0,
   "total": 1549
  },
- "run": "2027-01-01T10:31+09:00",
+ "run": "2027-01-02T05:18+09:00",
  "short_lnb": {
   "lnb_fetched": 1,
   "lnb_sample": null,
   "short_error": "KRX 로그인 실패: {\"previousMemberYn\":false,\"MDC_MBR_TP_CD\":\"\",\"MBR_NO\":\"\",\"_error_code\":\"CD005\",\"_error_message\":\"아이디 미존재\"}"
  },
- "targets": 5171
+ "targets": 5170
 }
