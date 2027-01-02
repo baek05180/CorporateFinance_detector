@@ -8,7 +8,7 @@
   "with_rate": 0
  },
  "crno_matched": 0,
- "dart_calls": 3521,
+ "dart_calls": 258,
  "listed": 2776,
  "mezz_docs": {
   "sec": 0,
@@ -23,17 +23,17 @@
   "live_corps": 953,
   "parsed": 0,
   "pending": 0,
-  "sec": 14,
+  "sec": 11,
   "todo": 0,
   "total": 2396
  },
  "price_hist_days": 120,
  "price_hist_fetched": 3,
  "prices": 2884,
- "profiles_done": 2369,
- "profiles_fresh": 2801,
+ "profiles_done": 110,
+ "profiles_fresh": 5060,
  "profiles_left": 0,
- "profiles_sec": 284,
+ "profiles_sec": 17,
  "px_fetched": 3,
  "rights_docs": {
   "discount": 965,
@@ -46,7 +46,7 @@
   "todo": 0,
   "total": 1549
  },
- "run": "2027-01-02T05:18+09:00",
+ "run": "2027-01-02T10:28+09:00",
  "short_lnb": {
   "lnb_fetched": 1,
   "lnb_sample": null,
